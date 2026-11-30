@@ -129,13 +129,17 @@ import re
 import sys
 
 build = pathlib.Path(sys.argv[1])
+home = (build / "index.html").read_text()
+if "به زودی بر می‌گردیم" in home:
+    print("    homepage is in coming-soon mode; skipping hub teaser check")
+    raise SystemExit(0)
+
 catalog = json.loads((build / "webmcp-catalog.json").read_text())
 hub = catalog.get("news", []) + catalog.get("articles", [])
 if not hub:
     sys.exit("webmcp catalog has no news or articles")
 newest = max(hub, key=lambda item: item.get("datetime") or item["date"])
 
-home = (build / "index.html").read_text()
 links = re.findall(r'href="(/(?:news|articles)/[^"]+)"', home)
 if not links:
     sys.exit("homepage has no hub teasers")
