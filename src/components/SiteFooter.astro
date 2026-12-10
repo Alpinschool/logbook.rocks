@@ -33,7 +33,17 @@ const skiHome = suiteUrl("ski", locale, "home");
       </ul>
     </div>
     <div>
-      <p class="muted">© {year} {t.footer.rights}</p>
+      <p class="muted">
+        {t.footer.copyrightMark}
+        {" "}
+        {year}
+        {" "}
+        <a href={motherHome}>{t.meta.motherName}</a>
+        {" "}
+        {t.footer.and}
+        {" "}
+        <a href={t.footer.kavehrsUrl} rel="noopener noreferrer">{t.footer.kavehrs}</a>
+      </p>
       <p class="muted small">
         <a href={localePath(locale, "contact")}>{t.nav.contact}</a>
         ·

@@ -68,6 +68,20 @@ describe("translation catalogs", () => {
     );
   });
 
+  it("keeps footer copyright parts in catalogs with exact Kavehrs.com spelling", () => {
+    expect(getMessages("fa").footer.and).toBe("و");
+    expect(getMessages("en").footer.and).toBe("and");
+    expect(getMessages("ar").footer.and).toBe("و");
+    expect(getMessages("fr").footer.and).toBe("et");
+    expect(getMessages("de").footer.and).toBe("und");
+    for (const locale of locales) {
+      const footer = getMessages(locale).footer;
+      expect(footer.kavehrs).toBe("Kavehrs.com");
+      expect(footer.kavehrsUrl).toBe("https://www.kavehrs.com");
+      expect(footer.copyrightMark).toBe("©");
+    }
+  });
+
   it("uses glossary section labels, not unit/Einheit wrappers", () => {
     const fa = getMessages("fa");
     const en = getMessages("en");

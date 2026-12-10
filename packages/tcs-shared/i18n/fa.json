@@ -168,9 +168,12 @@
     }
   },
   "footer": {
-    "rights": "بخش آلپی · مدرسه کوهنوردی تهران",
     "photoCredit": "عکس پس‌زمینه قله توچال: Safa Daneshvar (CC BY-SA 4.0)",
-    "suite": "مجموعهٔ مدرسه"
+    "suite": "مجموعهٔ مدرسه",
+    "copyrightMark": "©",
+    "and": "و",
+    "kavehrs": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "صفحه پیدا نشد",

@@ -168,9 +168,12 @@
     }
   },
   "footer": {
-    "rights": "Section alpine · École de montagne de Téhéran",
     "photoCredit": "Photo Tochal : Safa Daneshvar (CC BY-SA 4.0)",
-    "suite": "Suite de l’école"
+    "suite": "Suite de l’école",
+    "copyrightMark": "©",
+    "and": "et",
+    "kavehrs": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "Page introuvable",

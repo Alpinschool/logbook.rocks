@@ -168,9 +168,12 @@
     }
   },
   "footer": {
-    "rights": "Alpine section · Tehran Climbing School",
     "photoCredit": "Tochal background photo: Safa Daneshvar (CC BY-SA 4.0)",
-    "suite": "School suite"
+    "suite": "School suite",
+    "copyrightMark": "©",
+    "and": "and",
+    "kavehrs": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "Page not found",

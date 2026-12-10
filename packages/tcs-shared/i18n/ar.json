@@ -168,9 +168,12 @@
     }
   },
   "footer": {
-    "rights": "القسم الألبي · مدرسة طهران للجبال",
     "photoCredit": "صورة توچال الخلفية: Safa Daneshvar (CC BY-SA 4.0)",
-    "suite": "مجموعة المدرسة"
+    "suite": "مجموعة المدرسة",
+    "copyrightMark": "©",
+    "and": "و",
+    "kavehrs": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "الصفحة غير موجودة",

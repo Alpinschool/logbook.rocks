@@ -168,9 +168,12 @@
     }
   },
   "footer": {
-    "rights": "Alpin-Fachbereich · Teheraner Bergsteigerschule",
     "photoCredit": "Tochal-Hintergrundfoto: Safa Daneshvar (CC BY-SA 4.0)",
-    "suite": "Schul-Suite"
+    "suite": "Schul-Suite",
+    "copyrightMark": "©",
+    "and": "und",
+    "kavehrs": "Kavehrs.com",
+    "kavehrsUrl": "https://www.kavehrs.com"
   },
   "notFound": {
     "title": "Seite nicht gefunden",
