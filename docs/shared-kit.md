@@ -1,6 +1,6 @@
 # Shared design system & i18n kit (`packages/tcs-shared`)
 
-Copied from the mother site (`Alpinschool/climbingschool.ir`, branch `cursor/rebuild-mother-site-d9d7`) and adapted for the Alpine unit.
+Copied from the mother site (`Alpinschool/climbingschool.ir`, branch `cursor/rebuild-mother-site-d9d7`) and adapted for the Alpine section.
 
 ## Copied
 

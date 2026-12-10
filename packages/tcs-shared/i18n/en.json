@@ -1,14 +1,14 @@
 {
   "meta": {
-    "siteName": "Alpine unit — Tehran Climbing School",
+    "siteName": "Alpine section — Tehran Climbing School",
     "siteTagline": "Mountaineering, ice, dry-tooling, and the experience archive",
-    "shortName": "Alpine unit",
+    "shortName": "Alpine section",
     "motherName": "Tehran Climbing School",
     "motherUrl": "https://climbingschool.ir"
   },
   "nav": {
     "home": "Home",
-    "about": "About the unit",
+    "about": "About the section",
     "disciplines": "Disciplines",
     "courses": "Courses",
     "programs": "Programs & events",
@@ -35,36 +35,36 @@
     "noResults": "No results match this search."
   },
   "home": {
-    "title": "Alpine unit",
-    "description": "Alpine unit of Tehran Climbing School: mountaineering, ice climbing, dry-tooling, big and mixed climbs, with reports and route logging.",
-    "heroTitle": "Alpine unit",
+    "title": "Alpine section",
+    "description": "Alpine section of Tehran Climbing School: mountaineering, ice climbing, dry-tooling, big wall and long routes, and mixed climbing, with climb reports and route logging.",
+    "heroTitle": "Alpine section",
     "heroLead": "Alpine training and climb programs, route logging and ascent reports, and an experience archive—aligned with Tehran Climbing School.",
     "ctaDisciplines": "Disciplines",
     "ctaArchive": "Archive & route log",
     "ctaPrograms": "Climb programs",
-    "disciplinesHeading": "Disciplines in this unit",
-    "disciplinesLead": "Mountaineering, ice climbing, dry-tooling, big climbs, and mixed climbs.",
+    "disciplinesHeading": "Disciplines in this section",
+    "disciplinesLead": "Mountaineering, ice climbing, dry-tooling, big wall / long routes, and mixed climbing.",
     "archiveHeading": "Reports, route logging, and experience archive",
     "archiveLead": "The design reserves clear space for ascent reports, route logs, and browsing past experience. Live report submission remains a sample / ready-for-development feature.",
     "valuesHeading": "Values we practice",
     "valuesLead": "We show values through practical examples in alpine programs—not slogans alone."
   },
   "about": {
-    "title": "About the Alpine unit",
-    "description": "How the Alpine unit sits inside Tehran Climbing School.",
-    "heading": "About the Alpine unit",
-    "lead": "This unit focuses on alpine mountaineering, ice, dry-tooling, and big/mixed climbs, and links back to the mother site.",
-    "body1": "Beyond courses, the unit plans climb programs and related events, and keeps a structure ready for report archives and route logging.",
+    "title": "About the Alpine section",
+    "description": "How the Alpine section sits inside Tehran Climbing School.",
+    "heading": "About the Alpine section",
+    "lead": "This section focuses on alpine mountaineering, ice, dry-tooling, and big-wall / mixed climbing, and links back to the mother site.",
+    "body1": "Beyond courses, the section plans climb programs and related events, and keeps a structure ready for climb reports, route logs, and the experience archive.",
     "body2": "Until real details are confirmed, courses, dates, prices, and contacts stay marked as sample content."
   },
   "disciplines": {
-    "title": "Alpine unit disciplines",
-    "description": "Mountaineering, ice climbing, dry-tooling, big climbs, and mixed climbs.",
+    "title": "Alpine section disciplines",
+    "description": "Mountaineering, ice climbing, dry-tooling, big wall / long routes, and mixed climbing.",
     "heading": "Disciplines",
     "lead": "Each discipline keeps its own training and program focus; operational details remain sample.",
     "mountaineering": {
       "title": "Mountaineering",
-      "body": "Mountain travel with alpine skills, navigation, and risk management — sample unit intro."
+      "body": "Mountain travel with alpine skills, navigation, and risk management — sample section intro."
     },
     "ice": {
       "title": "Ice climbing",
@@ -75,17 +75,17 @@
       "body": "Tool practice on dry rock as a bridge to mixed and winter lines — sample intro."
     },
     "big": {
-      "title": "Big climbs",
-      "body": "Planning and running long multi-pitch alpine objectives — technical details still sample."
+      "title": "Big wall / long routes",
+      "body": "Planning and running long multi-pitch alpine and big-wall objectives — technical details still sample."
     },
     "mixed": {
-      "title": "Mixed climbs",
+      "title": "Mixed climbing",
       "body": "Combining rock, ice, and tools on mixed terrain — sample page structure copy."
     }
   },
   "courses": {
     "title": "Alpine courses",
-    "description": "Sample courses for the Alpine unit (replaceable).",
+    "description": "Sample courses for the Alpine section (replaceable).",
     "heading": "Courses and educational programs",
     "lead": "The list below is sample content; level, dates, price, and capacity are not final."
   },
@@ -93,7 +93,7 @@
     "title": "Climb programs and events",
     "description": "Sample alpine programs and events (replaceable).",
     "heading": "Programs and events",
-    "lead": "Climbs and events for the Alpine unit; operational details remain sample until confirmed.",
+    "lead": "Climbs and events for the Alpine section; operational details remain sample until confirmed.",
     "howToJoin": "How to join a program",
     "howToJoinBody": "When a real call is published, requirements, technical level, and capacity will appear here. For now only a sample contact path is shown.",
     "events": "Sample events"
@@ -105,8 +105,8 @@
     "lead": "Reports publish after programs finish. Items below illustrate structure only and will be replaced with confirmed content."
   },
   "news": {
-    "title": "Alpine unit news",
-    "description": "Sample news and notices for the unit.",
+    "title": "Alpine section news",
+    "description": "Sample news and notices for the section.",
     "heading": "News",
     "lead": "Until real news is published, only layout and sample items appear."
   },
@@ -131,7 +131,7 @@
     "devNote": "No real authentication or storage runs here."
   },
   "contact": {
-    "title": "Contact the Alpine unit",
+    "title": "Contact the Alpine section",
     "description": "Sample contact path until confirmed details are provided.",
     "heading": "Contact",
     "lead": "The form validates in the browser only and is not connected to a live service.",
@@ -168,7 +168,7 @@
     }
   },
   "footer": {
-    "rights": "Alpine unit · Tehran Climbing School",
+    "rights": "Alpine section · Tehran Climbing School",
     "photoCredit": "Tochal background photo: Safa Daneshvar (CC BY-SA 4.0)",
     "suite": "School suite"
   },
