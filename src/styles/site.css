@@ -133,18 +133,6 @@ html[lang="ar"] .page-hero h1 {
   margin-bottom: 0.55rem;
 }
 
-.tcs-dev {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.15rem 0.55rem;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--tcs-ice) 22%, white);
-  color: #1a4558;
-  font-size: 0.75rem;
-  font-weight: 650;
-  border: 1px solid color-mix(in srgb, var(--tcs-ice) 45%, transparent);
-}
-
 .contact-form,
 .account-panel {
   display: grid;

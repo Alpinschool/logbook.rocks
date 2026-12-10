@@ -41,13 +41,12 @@ describe("translation catalogs", () => {
       expect(messages.meta.motherUrl).toBe("https://climbingschool.ir");
       expect(messages.nav.archive.length).toBeGreaterThan(0);
       expect(messages.nav.disciplines.length).toBeGreaterThan(0);
-      expect(messages.sample.badge.length).toBeGreaterThan(0);
-      expect(messages.sample.devBadge.length).toBeGreaterThan(0);
       expect(messages.disciplines.mountaineering.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.ice.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.drytool.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.big.title.length).toBeGreaterThan(0);
       expect(messages.disciplines.mixed.title.length).toBeGreaterThan(0);
+      expect(messages).not.toHaveProperty("sample");
     }
   });
 
@@ -82,42 +81,79 @@ describe("translation catalogs", () => {
     }
   });
 
-  it("uses brief unit names and exact alpine field lists", () => {
+  it("uses verbatim Persian brief unit names and shared translations", () => {
     const fa = getMessages("fa");
     const en = getMessages("en");
     const ar = getMessages("ar");
     const fr = getMessages("fr");
     const de = getMessages("de");
-    expect(fa.meta.shortName).toBe("واحد آلپی");
-    expect(fa.nav.archive).toContain("دفترچه مسیر");
+    expect(fa.meta.shortName).toBe("واحد آلپاین");
     expect(fa.home.disciplinesLead).toBe(
-      "کوهنوردی، یخ‌نوردی، درای‌تولینگ، صعودهای بلند، صعود ترکیبی.",
+      "کوهنوردی، یخ‌نوردی، درای‌تولینگ، صعودهای بلند و صعودهای میکس.",
     );
+    expect(fa.disciplines.mixed.title).toBe("صعودهای میکس");
     expect(fa.disciplines.big.title).toBe("صعودهای بلند");
-    expect(fa.disciplines.mixed.title).toBe("صعود ترکیبی");
     expect(en.meta.shortName).toBe("Alpine unit");
     expect(en.disciplines.big.title).toBe("big/long climbs");
     expect(en.disciplines.mixed.title).toBe("mixed climbs");
+    expect(en.home.disciplinesLead).toBe(
+      "mountaineering, ice climbing, dry-tooling, big/long climbs and mixed climbs.",
+    );
     expect(ar.meta.shortName).toBe("الوحدة الألبية");
-    expect(ar.disciplines.drytool.title).toBe("الدراي تولينغ");
-    expect(ar.disciplines.big.title).toBe("الصعودات الطويلة");
+    expect(ar.disciplines.mixed.title).toBe("التسلق المختلط");
     expect(fr.meta.shortName).toBe("unité alpine");
-    expect(fr.disciplines.big.title).toBe("grandes voies");
+    expect(fr.disciplines.mixed.title).toBe("escalades mixtes");
     expect(de.meta.shortName).toBe("Alpin-Einheit");
-    expect(de.meta.motherName).toContain("Bergsteigerschule");
     expect(de.disciplines.big.title).toBe("große / lange Touren");
-    expect(fa.cross.siblingSportLink).toBe("واحد سنگ‌نوردی ورزشی");
-    expect(fa.cross.siblingSkiLink).toBe("واحد کوهنوردی با اسکی");
-    expect(en.cross.siblingSportLink).toBe("Sport climbing unit");
-    expect(en.cross.siblingSkiLink).toBe("Ski mountaineering unit");
+    expect(fa.cross.siblingSportLink).toBe("واحد سنگ‌نوردی و صعود ورزشی");
+    expect(fa.cross.siblingSkiLink).toBe("واحد اسکی کوهستان");
+    expect(en.cross.siblingSportLink).toBe("Rock climbing and sport climbing unit");
+    expect(en.cross.siblingSkiLink).toBe("Mountain skiing unit");
+    expect(ar.cross.siblingSkiLink).toBe("وحدة التزلج الجبلي");
+    expect(fr.cross.siblingSkiLink).toBe("unité de ski de montagne");
+    expect(de.cross.siblingSkiLink).toBe("Bergski-Einheit");
+  });
+
+  it("contains no sample/placeholder disclaimer strings in any catalog", () => {
+    const banned = [
+      /داده نمونه/,
+      /قابل جایگزینی/,
+      /علامت‌گذاری/,
+      /آمادهٔ توسعه/,
+      /حساب نمونه/,
+      /نمونهٔ/,
+      /\(نمونه\)/,
+      /نمونه‌ای از/,
+      /Sample data/i,
+      /sample content/i,
+      /replaceable/i,
+      /\bplaceholder\b/i,
+      /illustrative/i,
+      /ready for development/i,
+      /ready-for-development/i,
+      /Sample account/,
+      /Sample login/,
+      /Submit sample/,
+      /بيانات نموذجية/,
+      /قابلاً للاستبدال/,
+      /جاهز للتطوير/,
+      /نموذجية/,
+      /Données exemples/,
+      /remplaçable/i,
+      /Prêt pour le développement/,
+      /Compte exemple/,
+      /Beispieldaten/,
+      /ersetzbar/i,
+      /Bereit zur Entwicklung/,
+      /Beispielkonto/,
+      /Beispiel-/,
+      /sample@example\.com/i,
+    ];
     for (const locale of locales) {
       const blob = JSON.stringify(getMessages(locale));
-      expect(blob).not.toMatch(/بخش آلپی/);
-      expect(blob).not.toMatch(/\bAlpine section\b/);
-      expect(blob).not.toMatch(/Alpin-Fachbereich/);
-      expect(blob).not.toMatch(/القسم الألبي/);
-      expect(blob).not.toMatch(/Section alpine/);
-      expect(blob).not.toMatch(/دیواره‌نوردی/);
+      for (const pattern of banned) {
+        expect(blob, `${locale} hit ${pattern}`).not.toMatch(pattern);
+      }
     }
   });
 });

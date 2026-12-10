@@ -1,6 +1,6 @@
-# logbook.rocks — Alpine unit (Tehran Climbing School)
+# logbook.rocks — واحد آلپاین (Tehran Climbing School)
 
-Multilingual static site for the **Alpine unit** of مدرسه کوهنوردی تهران / Tehran Climbing School.
+Multilingual static site for **واحد آلپاین** / Alpine unit of مدرسه کوهنوردی تهران / Tehran Climbing School.
 
 - Domain: https://logbook.rocks
 - Stack: Astro (static) + TypeScript + shared kit in `packages/tcs-shared`
@@ -24,4 +24,4 @@ See [`docs/shared-kit.md`](docs/shared-kit.md) and [`docs/architecture.md`](docs
 
 ## Content note
 
-Courses, instructors, dates, prices, contacts, programs, reports, and routes are **sample / replaceable** until the owner supplies confirmed data. Registration, login, and report submission are marked **ready for development** and are not live. No outside organizational affiliations are claimed in site copy.
+Course, program, report, route, and news lists stay empty until the owner supplies confirmed data. Registration, login, and report submission are present but not operational. No outside organizational affiliations are claimed in site copy.

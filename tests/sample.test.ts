@@ -9,23 +9,17 @@ import {
   sampleRoutes,
 } from "../src/data/sample";
 
-describe("sample content guards", () => {
-  it("marks every course/program/report/route/news item as sample", () => {
-    const collections = [
-      ...sampleCourses,
-      ...samplePrograms,
-      ...sampleEvents,
-      ...sampleReports,
-      ...sampleRoutes,
-      ...sampleNews,
-    ];
-    expect(collections.length).toBeGreaterThan(0);
-    for (const item of collections) {
-      expect(item.sample).toBe(true);
-    }
+describe("content lists", () => {
+  it("keeps course/program/report/route/news lists empty until confirmed data exists", () => {
+    expect(sampleCourses).toEqual([]);
+    expect(samplePrograms).toEqual([]);
+    expect(sampleEvents).toEqual([]);
+    expect(sampleReports).toEqual([]);
+    expect(sampleRoutes).toEqual([]);
+    expect(sampleNews).toEqual([]);
   });
 
-  it("covers the five alpine disciplines", () => {
+  it("covers the five alpine disciplines from the brief", () => {
     expect([...disciplineKeys]).toEqual([
       "mountaineering",
       "ice",
@@ -33,15 +27,5 @@ describe("sample content guards", () => {
       "big",
       "mixed",
     ]);
-  });
-
-  it("provides localized titles for every locale key used on the site", () => {
-    const locales = ["fa", "en", "ar", "fr", "de"] as const;
-    for (const course of sampleCourses) {
-      for (const locale of locales) {
-        expect(course.titles[locale].length).toBeGreaterThan(0);
-        expect(course.levels[locale].length).toBeGreaterThan(0);
-      }
-    }
   });
 });

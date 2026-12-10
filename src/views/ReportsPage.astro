@@ -1,5 +1,4 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleReports } from "../data/sample";
 import { getMessages, localePath, type Locale } from "../lib/i18n";
@@ -14,7 +13,6 @@ const motherReports = suiteUrl("mother", locale, "reports");
     <div class="tcs-container">
       <h1>{t.reports.heading}</h1>
       <p class="tcs-lead">{t.reports.lead}</p>
-      <p class="tcs-notice">{t.sample.notice}</p>
       {
         sampleReports.length === 0 ? (
           <div class="tcs-status">{t.states.empty}</div>
@@ -22,7 +20,6 @@ const motherReports = suiteUrl("mother", locale, "reports");
           <div class="tcs-grid-3">
             {sampleReports.map((report) => (
               <article class="tcs-card">
-                <div class="item-meta"><SampleBadge t={t} /></div>
                 <h2>{report.titles[locale]}</h2>
                 <p class="tcs-lead">{report.summaries[locale]}</p>
               </article>

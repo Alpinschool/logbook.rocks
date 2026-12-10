@@ -50,7 +50,6 @@ const skiHome = suiteUrl("ski", locale, "home");
           disciplineKeys.map((key) => (
             <article class="tcs-card">
               <h3>{t.disciplines[key].title}</h3>
-              <p class="tcs-lead">{t.disciplines[key].body}</p>
               <a class="tcs-btn tcs-btn-ghost" href={`${localePath(locale, "disciplines")}#${key}`}>
                 {t.disciplines[key].title}
               </a>

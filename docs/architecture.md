@@ -1,6 +1,6 @@
 # Alpine unit architecture (`logbook.rocks`)
 
-Authoritative owner brief: Project store `docs/site-brief.md`.
+Authoritative owner brief: Project store `docs/site-brief-fa.md` (Persian verbatim). Shared unit translations: `internal/unit-translations.md`.
 
 ## Stack
 
@@ -22,8 +22,8 @@ Views in `src/views/*`; thin stubs under `src/pages/`.
 
 ## Pages
 
-Home, Disciplines, Courses, Programs & events, Reports, News, Archive & route log, About, Contact, Account (sample/ready-for-development), 404 + empty states.
+Home, Disciplines, Courses, Programs & events, Reports, News, Archive & route log, About, Contact, Account (not operational yet), 404 + empty states.
 
-## Sample content
+## Content lists
 
-`src/data/sample.ts` — all `sample: true`. UI shows badges/notices. Login/register/report submit are disabled placeholders.
+`src/data/sample.ts` — discipline keys only; course/program/report/route/news arrays stay empty until confirmed entries exist. No sample badges or disclaimer notices in the UI.

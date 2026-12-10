@@ -1,5 +1,4 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getMessages, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
@@ -11,18 +10,14 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.account.heading}</h1>
       <p class="tcs-lead">{t.account.lead}</p>
-      <p class="tcs-notice">
-        <SampleBadge t={t} />
-        <span class="tcs-dev">{t.sample.devBadge}</span>
-        {t.account.devNote}
-      </p>
+      <p class="tcs-lead">{t.account.devNote}</p>
 
       <div class="tcs-grid-3">
         <article class="tcs-card account-panel">
           <h2>{t.account.login}</h2>
           <label>
             {t.contact.email}
-            <input type="email" disabled placeholder={t.contact.placeholderEmail} />
+            <input type="email" disabled placeholder={t.contact.emailHint} />
           </label>
           <button class="tcs-btn tcs-btn-ghost" type="button" disabled>{t.account.login}</button>
         </article>

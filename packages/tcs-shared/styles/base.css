@@ -72,18 +72,7 @@ a:hover {
   color: var(--tcs-text-muted);
 }
 
-.tcs-sample {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.15rem 0.55rem;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--tcs-rope) 22%, white);
-  color: #5c431f;
-  font-size: 0.75rem;
-  font-weight: 650;
-  border: 1px solid color-mix(in srgb, var(--tcs-rope) 45%, transparent);
-}
+
 
 .tcs-btn {
   appearance: none;
@@ -190,13 +179,7 @@ html[lang="ar"] .tcs-display {
   margin: 0 0 var(--tcs-space-5);
 }
 
-.tcs-notice {
-  margin: 0 0 var(--tcs-space-5);
-  padding: var(--tcs-space-3) var(--tcs-space-4);
-  border-inline-start: 3px solid var(--tcs-rope);
-  background: color-mix(in srgb, var(--tcs-rope) 10%, white);
-  color: #4d3a1d;
-}
+
 
 @media (prefers-reduced-motion: reduce) {
   *,

@@ -1,6 +1,5 @@
 ---
 import ContactForm from "../components/ContactForm.astro";
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getMessages, type Locale } from "../lib/i18n";
 import { suiteUrl } from "../lib/sites";
@@ -16,10 +15,6 @@ const motherContact = suiteUrl("mother", locale, "contact");
       <p class="tcs-lead">{t.cross.contactSummary}</p>
       <p>
         <a class="tcs-btn tcs-btn-primary" href={motherContact}>{t.cross.contactMotherLink}</a>
-      </p>
-      <p class="tcs-notice">
-        <SampleBadge t={t} />
-        {t.contact.placeholderContact}
       </p>
       <ContactForm t={t} />
     </div>

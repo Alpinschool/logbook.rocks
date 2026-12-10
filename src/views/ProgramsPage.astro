@@ -1,5 +1,4 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleEvents, samplePrograms } from "../data/sample";
 import { getMessages, type Locale } from "../lib/i18n";
@@ -14,30 +13,33 @@ const motherPrograms = suiteUrl("mother", locale, "programs");
     <div class="tcs-container">
       <h1>{t.programs.heading}</h1>
       <p class="tcs-lead">{t.programs.lead}</p>
-      <p class="tcs-notice">{t.sample.notice}</p>
-      <div class="tcs-grid-3">
-        {
-          samplePrograms.map((program) => (
-            <article class="tcs-card">
-              <div class="item-meta"><SampleBadge t={t} /></div>
-              <h2>{program.titles[locale]}</h2>
-              <p class="tcs-lead">{program.dates[locale]}</p>
-            </article>
-          ))
-        }
-      </div>
+      {
+        samplePrograms.length === 0 ? (
+          <div class="tcs-status">{t.states.empty}</div>
+        ) : (
+          <div class="tcs-grid-3">
+            {samplePrograms.map((program) => (
+              <article class="tcs-card">
+                <h2>{program.titles[locale]}</h2>
+              </article>
+            ))}
+          </div>
+        )
+      }
       <h2>{t.programs.events}</h2>
-      <div class="tcs-grid-3">
-        {
-          sampleEvents.map((event) => (
-            <article class="tcs-card">
-              <div class="item-meta"><SampleBadge t={t} /></div>
-              <h3>{event.titles[locale]}</h3>
-              <p class="tcs-lead">{event.dates[locale]}</p>
-            </article>
-          ))
-        }
-      </div>
+      {
+        sampleEvents.length === 0 ? (
+          <div class="tcs-status">{t.states.empty}</div>
+        ) : (
+          <div class="tcs-grid-3">
+            {sampleEvents.map((event) => (
+              <article class="tcs-card">
+                <h3>{event.titles[locale]}</h3>
+              </article>
+            ))}
+          </div>
+        )
+      }
       <h2>{t.programs.howToJoin}</h2>
       <p class="tcs-lead">{t.cross.howToJoinSummary}</p>
       <a class="tcs-btn tcs-btn-primary" href={motherPrograms}>{t.cross.howToJoinLink}</a>

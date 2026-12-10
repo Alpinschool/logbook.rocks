@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteName": "unité alpine — École de montagne de Téhéran",
-    "siteTagline": "alpinisme, cascade de glace, dry-tooling, grandes voies, escalade mixte",
+    "siteTagline": "alpinisme, cascade de glace, dry-tooling, grandes voies et escalades mixtes",
     "shortName": "unité alpine",
     "motherName": "École de montagne de Téhéran",
     "motherUrl": "https://climbingschool.ir"
@@ -16,16 +16,11 @@
     "news": "Actualités",
     "archive": "Archives et carnet de voies",
     "contact": "Contact",
-    "account": "Compte exemple",
+    "account": "Compte",
     "menu": "Menu",
     "skip": "Aller au contenu",
     "language": "Langue",
     "mother": "Site mère"
-  },
-  "sample": {
-    "badge": "Données exemples",
-    "notice": "Cette unité utilise un contenu exemple clairement marqué, remplaçable, et n’est pas définitive tant qu’elle n’est pas confirmée.",
-    "devBadge": "Prêt pour le développement"
   },
   "states": {
     "loading": "Chargement…",
@@ -36,119 +31,113 @@
   },
   "home": {
     "title": "unité alpine",
-    "description": "unité alpine de l’École de montagne de Téhéran : alpinisme, cascade de glace, dry-tooling, grandes voies et escalade mixte, avec carnet de voies, comptes rendus et archive d’expérience.",
+    "description": "unité alpine de l’École de montagne de Téhéran : alpinisme, cascade de glace, dry-tooling, grandes voies et escalades mixtes, avec carnet de voies, comptes rendus et archive d’expérience.",
     "heroTitle": "unité alpine",
     "heroLead": "Formation et programmes de course dans les disciplines de cette unité, avec carnet de voies, comptes rendus d’ascension et archive d’expérience — alignés sur l’École de montagne de Téhéran.",
     "ctaDisciplines": "Disciplines",
     "ctaArchive": "Archives et carnet",
     "ctaPrograms": "Programmes de course",
     "disciplinesHeading": "Disciplines de cette unité",
-    "disciplinesLead": "alpinisme, cascade de glace, dry-tooling, grandes voies, escalade mixte.",
+    "disciplinesLead": "alpinisme, cascade de glace, dry-tooling, grandes voies et escalades mixtes.",
     "archiveHeading": "Comptes rendus, carnet de voies et archive",
-    "archiveLead": "Le design réserve un espace clair aux comptes rendus, au carnet de voies et à la consultation des expériences. La soumission réelle reste un exemple / prêt pour le développement.",
+    "archiveLead": "Le design réserve un espace clair aux comptes rendus, au carnet de voies et à la consultation des expériences.",
     "valuesHeading": "Valeurs que nous pratiquons",
-    "valuesLead": "Les valeurs de l’école sont montrées par des exemples concrets dans les programmes de cette unité."
+    "valuesLead": "Les valeurs de l’école sont mises en pratique dans les programmes de cette unité."
   },
   "about": {
     "title": "À propos de l’unité alpine",
     "description": "Place de l’unité alpine au sein de l’École de montagne de Téhéran.",
     "heading": "À propos de l’unité alpine",
-    "lead": "Cette unité se concentre sur l’alpinisme, la cascade de glace, le dry-tooling, les grandes voies et l’escalade mixte, et renvoie au site mère.",
+    "lead": "Cette unité se concentre sur l’alpinisme, la cascade de glace, le dry-tooling, les grandes voies et les escalades mixtes, et renvoie au site mère.",
     "body1": "Cette page situe seulement l’unité alpine ; la présentation complète de l’école, les valeurs et la bibliothèque sont sur le site mère.",
-    "body2": "Tant que les détails réels ne sont pas confirmés, cours, dates, prix et contacts restent marqués comme exemples."
+    "body2": "Outre la formation, l’école planifie et mène des courses notables nationales et internationales."
   },
   "disciplines": {
     "title": "Disciplines de l’unité alpine",
-    "description": "alpinisme, cascade de glace, dry-tooling, grandes voies, escalade mixte.",
+    "description": "alpinisme, cascade de glace, dry-tooling, grandes voies et escalades mixtes.",
     "heading": "Disciplines",
-    "lead": "La liste des disciplines suit le brief de l’unité ; les détails opérationnels restent des exemples remplaçables.",
+    "lead": "Les domaines de cette unité suivent la structure de l’école.",
     "mountaineering": {
-      "title": "alpinisme",
-      "body": "Intro exemple pour l’alpinisme — remplaçable."
+      "title": "alpinisme"
     },
     "ice": {
-      "title": "cascade de glace",
-      "body": "Intro exemple pour la cascade de glace — remplaçable."
+      "title": "cascade de glace"
     },
     "drytool": {
-      "title": "dry-tooling",
-      "body": "Intro exemple pour le dry-tooling — remplaçable."
+      "title": "dry-tooling"
     },
     "big": {
-      "title": "grandes voies",
-      "body": "Intro exemple pour les grandes voies — remplaçable."
+      "title": "grandes voies"
     },
     "mixed": {
-      "title": "escalade mixte",
-      "body": "Intro exemple pour l’escalade mixte — remplaçable."
+      "title": "escalades mixtes"
     }
   },
   "courses": {
     "title": "Cours",
-    "description": "Cours exemples pour l’unité alpine (remplaçables).",
+    "description": "Cours et programmes éducatifs de l’unité alpine.",
     "heading": "Cours et programmes éducatifs",
-    "lead": "La liste ci-dessous est un exemple ; niveau, dates, prix et capacité ne sont pas définitifs."
+    "lead": "La liste des cours de cette unité sera complétée progressivement."
   },
   "programs": {
     "title": "Programmes de course et événements",
-    "description": "Programmes et événements exemples de l’unité alpine (remplaçables).",
+    "description": "Programmes et événements de l’unité alpine.",
     "heading": "Programmes et événements",
-    "lead": "Courses et événements pour l’unité alpine ; détails opérationnels encore exemples.",
+    "lead": "Courses et événements pour l’unité alpine.",
     "howToJoin": "Comment rejoindre un programme",
-    "howToJoinBody": "L’inscription aux programmes de l’école est sur le site mère ; seul un contact exemple de l’unité alpine reste ici.",
-    "events": "Événements exemples"
+    "howToJoinBody": "L’inscription aux programmes de l’école est sur le site mère.",
+    "events": "Événements"
   },
   "reports": {
     "title": "Comptes rendus",
-    "description": "Structure exemple pour les comptes rendus et l’archive d’expérience.",
+    "description": "Comptes rendus et archive d’expérience de l’unité alpine.",
     "heading": "Comptes rendus",
-    "lead": "Les comptes rendus sont publiés après les programmes. Les éléments ci-dessous illustrent seulement la structure."
+    "lead": "Les comptes rendus sont publiés après les programmes."
   },
   "news": {
     "title": "Actualités de l’unité alpine",
-    "description": "Actualités et avis exemples pour l’unité.",
+    "description": "Actualités et avis de l’unité alpine.",
     "heading": "Actualités",
-    "lead": "Tant que de vraies actualités ne sont pas publiées, seuls le modèle et des exemples apparaissent."
+    "lead": "Actualités et avis de cette unité."
   },
   "archive": {
     "title": "Archive d’expérience et carnet de voies",
-    "description": "Vue exemple pour archives, voies et journal d’expérience.",
+    "description": "Carnet de voies, comptes rendus et archive d’expérience.",
     "heading": "Archives et carnet de voies",
-    "lead": "Cette page montre le modèle d’archive, des entrées de voies exemples et des liens vers les comptes rendus.",
-    "routesHeading": "Voies enregistrées (exemple)",
-    "routesLead": "Le carnet réel s’active une fois l’infrastructure connectée ; les éléments ci-dessous sont seulement une structure d’interface.",
+    "lead": "Cette page sert au carnet de voies, à la liste des voies et aux liens vers les comptes rendus.",
+    "routesHeading": "Voies enregistrées",
+    "routesLead": "Les voies enregistrées apparaîtront ici une fois l’infrastructure connectée.",
     "emptyHint": "Quand un compte rendu confirmé existe, une liste filtrable par discipline et saison apparaît ici.",
-    "submitCta": "Soumettre un compte rendu (exemple / prêt pour le développement)"
+    "submitCta": "Soumettre un compte rendu"
   },
   "account": {
-    "title": "Compte exemple",
-    "description": "Inscription, connexion et soumission de comptes rendus comme fonctions exemples / prêtes pour le développement.",
+    "title": "Compte",
+    "description": "Inscription, connexion et soumission de comptes rendus.",
     "heading": "Compte et soumission",
-    "lead": "Inscription, connexion et soumission ne sont pas actives. Cette page montre seulement un modèle prêt pour le développement.",
-    "login": "Connexion exemple",
-    "register": "Inscription exemple",
-    "submitReport": "Soumission exemple",
-    "devNote": "Aucune authentification ni stockage réel ici."
+    "lead": "Inscription, connexion et soumission ne sont pas encore opérationnelles.",
+    "login": "Connexion",
+    "register": "Inscription",
+    "submitReport": "Soumettre un compte rendu",
+    "devNote": "Ces fonctions ne sont pas encore activées."
   },
   "contact": {
     "title": "Contacter l’unité alpine",
-    "description": "Chemin de contact exemple jusqu’à confirmation des détails.",
+    "description": "Contacter l’unité alpine de l’École de montagne de Téhéran.",
     "heading": "Contact",
-    "lead": "Le contact général de l’école est sur le site mère. Le formulaire ci-dessous est un exemple local de l’unité alpine, sans envoi réel.",
+    "lead": "Le contact général de l’école est sur le site mère. Le formulaire ci-dessous concerne cette unité.",
     "name": "Nom",
     "email": "E-mail",
     "message": "Message",
-    "submit": "Envoyer l’exemple",
-    "success": "Accepté localement (l’envoi réel n’est pas encore activé).",
+    "submit": "Envoyer",
+    "success": "Message enregistré.",
     "emailError": "Saisissez un e-mail valide.",
     "required": "Ce champ est obligatoire.",
-    "placeholderEmail": "sample@example.com",
-    "placeholderContact": "Adresse et téléphone réels apparaîtront ici après confirmation."
+    "emailHint": "name@example.com"
   },
   "values": {
     "nature": {
       "title": "Protéger la nature",
-      "example": "Chaque appel de programme exemple inclut un guide de conduite en montagne et un plan déchets."
+      "example": "Les appels de programme incluent un guide de conduite en montagne et un plan déchets."
     },
     "travel": {
       "title": "Voyage à faible impact",
@@ -164,7 +153,7 @@
     },
     "fairness": {
       "title": "Équité et responsabilité collective",
-      "example": "Capacité et rôles exemples sont indiqués clairement ; le débrief collectif fait partie de l’apprentissage."
+      "example": "Capacité et rôles sont indiqués clairement ; le débrief collectif fait partie de l’apprentissage."
     }
   },
   "footer": {
@@ -182,22 +171,22 @@
     "home": "Retour à l’accueil"
   },
   "cross": {
-    "valuesSummary": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité collective — sont publiées avec des exemples pratiques sur le site mère.",
+    "valuesSummary": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité collective — sont présentées concrètement sur le site mère.",
     "valuesLink": "Valeurs et à propos de l’école",
     "aboutSchoolLink": "À propos de l’École de montagne de Téhéran",
-    "howToJoinSummary": "Comment rejoindre les programmes de l’école est expliqué sur le site mère ; cette page ne liste que des programmes exemples de l’unité alpine.",
+    "howToJoinSummary": "Comment rejoindre les programmes de l’école est expliqué sur le site mère.",
     "howToJoinLink": "Programmes de course sur le site mère",
-    "coursesSchoolSummary": "Les cours généraux de l’école sont sur le site mère ; les éléments ci-dessous sont des exemples de l’unité alpine.",
+    "coursesSchoolSummary": "Les cours généraux de l’école sont sur le site mère.",
     "coursesSchoolLink": "Cours de l’école",
     "librarySummary": "La bibliothèque de fascicules est hébergée sur le site mère.",
     "libraryLink": "Bibliothèque de fascicules",
-    "contactSummary": "Le contact général de l’école est sur le site mère. Le formulaire ci-dessous est un exemple de contact de l’unité alpine, sans service réel.",
+    "contactSummary": "Le contact général de l’école est sur le site mère.",
     "contactMotherLink": "Contacter l’école",
     "siblingsHeading": "Unités liées",
-    "siblingSport": "Pour l’escalade, l’escalade en salle et les voies sportives, voir l’unité d’escalade sportive.",
-    "siblingSportLink": "unité d’escalade sportive",
-    "siblingSki": "Pour le ski-alpinisme et le ski, voir l’unité de ski-alpinisme.",
-    "siblingSkiLink": "unité de ski-alpinisme",
+    "siblingSport": "Pour l’escalade, l’escalade de paroi et l’escalade sportive, voir l’unité d’escalade et d’escalade sportive.",
+    "siblingSportLink": "unité d’escalade et d’escalade sportive",
+    "siblingSki": "Pour l’alpinisme à skis et le ski, voir l’unité de ski de montagne.",
+    "siblingSkiLink": "unité de ski de montagne",
     "motherProgramsLink": "Programmes de course de l’école",
     "motherReportsLink": "Comptes rendus de l’école"
   }
