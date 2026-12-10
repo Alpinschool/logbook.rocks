@@ -1,15 +1,18 @@
 ---
-import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { disciplineKeys } from "../data/sample";
 import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
 const t = getMessages(locale);
-const valueKeys = ["nature", "travel", "access", "solidarity", "fairness"] as const;
+const motherAbout = suiteUrl("mother", locale, "about");
+const motherLibrary = suiteUrl("mother", locale, "library");
+const sportHome = suiteUrl("sport", locale, "home");
+const skiHome = suiteUrl("ski", locale, "home");
 ---
 <BaseLayout locale={locale} route="home" title={t.home.title} description={t.home.description}>
   <section class="hero" aria-label={t.home.heroTitle}>
@@ -73,19 +76,26 @@ const valueKeys = ["nature", "travel", "access", "solidarity", "fairness"] as co
   <section class="tcs-section" aria-labelledby="values-heading">
     <div class="tcs-container">
       <h2 id="values-heading">{t.home.valuesHeading}</h2>
-      <p class="tcs-lead">{t.home.valuesLead}</p>
-      <div class="value-list">
-        {
-          valueKeys.map((key) => (
-            <article>
-              <div class="item-meta">
-                <h3>{t.values[key].title}</h3>
-                <SampleBadge t={t} />
-              </div>
-              <p>{t.values[key].example}</p>
-            </article>
-          ))
-        }
+      <p class="tcs-lead">{t.cross.valuesSummary}</p>
+      <div class="hero-actions">
+        <a class="tcs-btn tcs-btn-primary" href={motherAbout}>{t.cross.valuesLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherLibrary}>{t.cross.libraryLink}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tcs-section" aria-labelledby="siblings-heading">
+    <div class="tcs-container">
+      <h2 id="siblings-heading">{t.cross.siblingsHeading}</h2>
+      <div class="tcs-grid-3">
+        <article class="tcs-card">
+          <p class="tcs-lead">{t.cross.siblingSport}</p>
+          <a class="tcs-btn tcs-btn-ghost" href={sportHome}>{t.cross.siblingSportLink}</a>
+        </article>
+        <article class="tcs-card">
+          <p class="tcs-lead">{t.cross.siblingSki}</p>
+          <a class="tcs-btn tcs-btn-ghost" href={skiHome}>{t.cross.siblingSkiLink}</a>
+        </article>
       </div>
     </div>
   </section>

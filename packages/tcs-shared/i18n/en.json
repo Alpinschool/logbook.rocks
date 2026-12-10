@@ -36,7 +36,7 @@
   },
   "home": {
     "title": "Alpine section",
-    "description": "Alpine section of Tehran Climbing School: mountaineering, ice climbing, dry-tooling, big wall and long routes, and mixed climbing, with climb reports and route logging.",
+    "description": "Alpine section of Tehran Climbing School: technical mountaineering, ice climbing, dry-tooling, big wall and mixed climbing, with route log and climb reports.",
     "heroTitle": "Alpine section",
     "heroLead": "Alpine training and climb programs, route logging and ascent reports, and an experience archive—aligned with Tehran Climbing School.",
     "ctaDisciplines": "Disciplines",
@@ -54,7 +54,7 @@
     "description": "How the Alpine section sits inside Tehran Climbing School.",
     "heading": "About the Alpine section",
     "lead": "This section focuses on alpine mountaineering, ice, dry-tooling, and big-wall / mixed climbing, and links back to the mother site.",
-    "body1": "Beyond courses, the section plans climb programs and related events, and keeps a structure ready for climb reports, route logs, and the experience archive.",
+    "body1": "This page only situates the Alpine section; the full school intro, values, and library live on the mother site.",
     "body2": "Until real details are confirmed, courses, dates, prices, and contacts stay marked as sample content."
   },
   "disciplines": {
@@ -95,7 +95,7 @@
     "heading": "Programs and events",
     "lead": "Climbs and events for the Alpine section; operational details remain sample until confirmed.",
     "howToJoin": "How to join a program",
-    "howToJoinBody": "When a real call is published, requirements, technical level, and capacity will appear here. For now only a sample contact path is shown.",
+    "howToJoinBody": "Joining school programs is documented on the mother site; only a sample alpine-section contact path remains here.",
     "events": "Sample events"
   },
   "reports": {
@@ -134,7 +134,7 @@
     "title": "Contact the Alpine section",
     "description": "Sample contact path until confirmed details are provided.",
     "heading": "Contact",
-    "lead": "The form validates in the browser only and is not connected to a live service.",
+    "lead": "General school contact is on the mother site. The form below is a local alpine-section sample without live delivery.",
     "name": "Name",
     "email": "Email",
     "message": "Message",
@@ -177,5 +177,25 @@
     "heading": "404",
     "lead": "This path does not exist or has moved.",
     "home": "Back home"
+  },
+  "cross": {
+    "valuesSummary": "School-wide values—nature care, low-impact travel, inclusion, solidarity, and shared responsibility—are published with practical examples on the mother site.",
+    "valuesLink": "Values and about the school",
+    "aboutSchoolLink": "About Tehran Climbing School",
+    "howToJoinSummary": "How to join school programs is explained on the mother site; this page lists alpine-section sample programs only.",
+    "howToJoinLink": "Climb programs on the mother site",
+    "coursesSchoolSummary": "General school courses live on the mother site; items below are alpine-section samples only.",
+    "coursesSchoolLink": "School courses",
+    "librarySummary": "The handout library is hosted on the mother site.",
+    "libraryLink": "Handout library",
+    "contactSummary": "General school contact is on the mother site. The form below is a sample alpine-section contact path and is not connected to a live service.",
+    "contactMotherLink": "Contact the school",
+    "siblingsHeading": "Related sections",
+    "siblingSport": "For rock climbing, indoor walls, and sport climbing, see the sport climbing section.",
+    "siblingSportLink": "Sport climbing section",
+    "siblingSki": "For ski touring and ski mountaineering, see the ski mountaineering section.",
+    "siblingSkiLink": "Ski mountaineering section",
+    "motherProgramsLink": "School climb programs",
+    "motherReportsLink": "School climb reports"
   }
 }

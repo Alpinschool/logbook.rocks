@@ -1,11 +1,17 @@
 ---
 import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
 const t = getMessages(locale);
 const year = new Date().getFullYear();
+const motherHome = suiteUrl("mother", locale, "home");
+const motherLibrary = suiteUrl("mother", locale, "library");
+const motherContact = suiteUrl("mother", locale, "contact");
+const sportHome = suiteUrl("sport", locale, "home");
+const skiHome = suiteUrl("ski", locale, "home");
 ---
 <footer class="footer">
   <div class="tcs-container grid">
@@ -13,21 +19,25 @@ const year = new Date().getFullYear();
       <p class="brand">{t.meta.shortName}</p>
       <p class="muted">{t.meta.siteTagline}</p>
       <p class="muted small">
-        <a href={t.meta.motherUrl} rel="noopener noreferrer">{t.meta.motherName}</a>
+        <a href={motherHome}>{t.meta.motherName}</a>
       </p>
     </div>
     <div>
       <p class="label">{t.footer.suite}</p>
       <ul>
-        <li><a href={t.meta.motherUrl} rel="noopener noreferrer">{t.nav.mother}</a></li>
+        <li><a href={motherHome}>{t.nav.mother}</a></li>
+        <li><a href={motherLibrary}>{t.cross.libraryLink}</a></li>
+        <li><a href={sportHome}>{t.cross.siblingSportLink}</a></li>
+        <li><a href={skiHome}>{t.cross.siblingSkiLink}</a></li>
         <li><a href={localePath(locale, "archive")}>{t.nav.archive}</a></li>
-        <li><a href={localePath(locale, "account")}>{t.nav.account}</a></li>
       </ul>
     </div>
     <div>
       <p class="muted">© {year} {t.footer.rights}</p>
       <p class="muted small">
         <a href={localePath(locale, "contact")}>{t.nav.contact}</a>
+        ·
+        <a href={motherContact}>{t.cross.contactMotherLink}</a>
       </p>
       <p class="muted small">
         {t.footer.photoCredit} —

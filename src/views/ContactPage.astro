@@ -3,15 +3,20 @@ import ContactForm from "../components/ContactForm.astro";
 import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getMessages, type Locale } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const motherContact = suiteUrl("mother", locale, "contact");
 ---
 <BaseLayout locale={locale} route="contact" title={t.contact.title} description={t.contact.description}>
   <section class="page-hero">
     <div class="tcs-container">
       <h1>{t.contact.heading}</h1>
-      <p class="tcs-lead">{t.contact.lead}</p>
+      <p class="tcs-lead">{t.cross.contactSummary}</p>
+      <p>
+        <a class="tcs-btn tcs-btn-primary" href={motherContact}>{t.cross.contactMotherLink}</a>
+      </p>
       <p class="tcs-notice">
         <SampleBadge t={t} />
         {t.contact.placeholderContact}

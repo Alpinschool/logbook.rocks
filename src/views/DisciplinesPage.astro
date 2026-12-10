@@ -3,9 +3,12 @@ import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { disciplineKeys } from "../data/sample";
 import { getMessages, type Locale } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const sportDisciplines = suiteUrl("sport", locale, "disciplines");
+const skiDisciplines = suiteUrl("ski", locale, "disciplines");
 ---
 <BaseLayout locale={locale} route="disciplines" title={t.disciplines.title} description={t.disciplines.description}>
   <section class="page-hero">
@@ -26,6 +29,15 @@ const t = getMessages(locale);
           ))
         }
       </div>
+      <h2>{t.cross.siblingsHeading}</h2>
+      <p class="tcs-lead">{t.cross.siblingSport}</p>
+      <p>
+        <a class="tcs-btn tcs-btn-ghost" href={sportDisciplines}>{t.cross.siblingSportLink}</a>
+      </p>
+      <p class="tcs-lead">{t.cross.siblingSki}</p>
+      <p>
+        <a class="tcs-btn tcs-btn-ghost" href={skiDisciplines}>{t.cross.siblingSkiLink}</a>
+      </p>
     </div>
   </section>
 </BaseLayout>
