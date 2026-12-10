@@ -1,14 +1,14 @@
 {
   "meta": {
-    "siteName": "Unité alpine — École d’escalade de Téhéran",
+    "siteName": "Section alpine — École de montagne de Téhéran",
     "siteTagline": "Alpinisme, glace, dry-tooling et archives d’expérience",
-    "shortName": "Unité alpine",
-    "motherName": "École d’escalade de Téhéran",
+    "shortName": "Section alpine",
+    "motherName": "École de montagne de Téhéran",
     "motherUrl": "https://climbingschool.ir"
   },
   "nav": {
     "home": "Accueil",
-    "about": "À propos de l’unité",
+    "about": "À propos de la section",
     "disciplines": "Disciplines",
     "courses": "Cours",
     "programs": "Programmes et événements",
@@ -35,31 +35,31 @@
     "noResults": "Aucun résultat pour cette recherche."
   },
   "home": {
-    "title": "Unité alpine",
-    "description": "Unité alpine de l’École d’escalade de Téhéran : alpinisme, cascade de glace, dry-tooling, grandes courses et mixtes, avec comptes rendus et carnet de voies.",
-    "heroTitle": "Unité alpine",
-    "heroLead": "Formation et programmes alpins, carnet de voies et comptes rendus d’ascension, archive d’expérience — alignés sur l’École d’escalade de Téhéran.",
+    "title": "Section alpine",
+    "description": "Section alpine de l’École de montagne de Téhéran : alpinisme, cascade de glace, dry-tooling, grandes voies et escalade mixte, avec comptes rendus et carnet de voies.",
+    "heroTitle": "Section alpine",
+    "heroLead": "Formation et programmes alpins, carnet de voies et comptes rendus d’ascension, archive d’expérience — alignés sur l’École de montagne de Téhéran.",
     "ctaDisciplines": "Disciplines",
     "ctaArchive": "Archives et carnet",
     "ctaPrograms": "Programmes de course",
-    "disciplinesHeading": "Disciplines de cette unité",
-    "disciplinesLead": "Alpinisme, cascade de glace, dry-tooling, grandes courses et courses mixtes.",
+    "disciplinesHeading": "Disciplines de cette section",
+    "disciplinesLead": "Alpinisme, cascade de glace, dry-tooling, grandes voies et escalade mixte.",
     "archiveHeading": "Comptes rendus, carnet de voies et archive",
     "archiveLead": "Le design réserve un espace clair aux comptes rendus, au carnet de voies et à la consultation des expériences. La soumission réelle reste un exemple / prêt pour le développement.",
     "valuesHeading": "Valeurs que nous pratiquons",
     "valuesLead": "Nous montrons les valeurs par des exemples concrets dans les programmes alpins."
   },
   "about": {
-    "title": "À propos de l’unité alpine",
-    "description": "Place de l’unité alpine au sein de l’École d’escalade de Téhéran.",
-    "heading": "À propos de l’unité alpine",
-    "lead": "Cette unité se concentre sur l’alpinisme, la glace, le dry-tooling et les grandes courses / mixtes, et renvoie au site mère.",
-    "body1": "Au-delà des cours, l’unité planifie des programmes et événements, et prépare une structure pour archives de comptes rendus et carnet de voies.",
+    "title": "À propos de la section alpine",
+    "description": "Place de la section alpine au sein de l’École de montagne de Téhéran.",
+    "heading": "À propos de la section alpine",
+    "lead": "Cette section se concentre sur l’alpinisme, la glace, le dry-tooling et les grandes courses / mixtes, et renvoie au site mère.",
+    "body1": "Au-delà des cours, la section planifie des programmes et événements, et prépare une structure pour archives de comptes rendus et carnet de voies.",
     "body2": "Tant que les détails réels ne sont pas confirmés, cours, dates, prix et contacts restent marqués comme exemples."
   },
   "disciplines": {
-    "title": "Disciplines de l’unité alpine",
-    "description": "Alpinisme, glace, dry-tooling, grandes courses et mixtes.",
+    "title": "Disciplines de la section alpine",
+    "description": "Alpinisme, glace, dry-tooling, grandes voies et escalade mixte.",
     "heading": "Disciplines",
     "lead": "Chaque discipline garde son focus formation et programmes ; les détails opérationnels restent des exemples.",
     "mountaineering": {
@@ -75,17 +75,17 @@
       "body": "Pratique des outils sur rocher sec comme pont vers le mixte et l’hiver — intro exemple."
     },
     "big": {
-      "title": "Grandes courses",
+      "title": "Grandes voies",
       "body": "Planification et réalisation d’objectifs alpins longs multipitch — détails techniques encore exemples."
     },
     "mixed": {
-      "title": "Courses mixtes",
+      "title": "Escalade mixte",
       "body": "Combiner rocher, glace et outils sur terrain mixte — texte de structure exemple."
     }
   },
   "courses": {
     "title": "Cours alpins",
-    "description": "Cours exemples pour l’unité alpine (remplaçables).",
+    "description": "Cours exemples pour la section alpine (remplaçables).",
     "heading": "Cours et programmes éducatifs",
     "lead": "La liste ci-dessous est un exemple ; niveau, dates, prix et capacité ne sont pas définitifs."
   },
@@ -93,7 +93,7 @@
     "title": "Programmes de course et événements",
     "description": "Programmes et événements alpins exemples (remplaçables).",
     "heading": "Programmes et événements",
-    "lead": "Courses et événements pour l’unité alpine ; détails opérationnels encore exemples.",
+    "lead": "Courses et événements pour la section alpine ; détails opérationnels encore exemples.",
     "howToJoin": "Comment rejoindre un programme",
     "howToJoinBody": "Lorsqu’un appel réel sera publié, prérequis, niveau technique et capacité apparaîtront ici. Pour l’instant seul un contact exemple est montré.",
     "events": "Événements exemples"
@@ -105,8 +105,8 @@
     "lead": "Les comptes rendus sont publiés après les programmes. Les éléments ci-dessous illustrent seulement la structure."
   },
   "news": {
-    "title": "Actualités de l’unité alpine",
-    "description": "Actualités et avis exemples pour l’unité.",
+    "title": "Actualités de la section alpine",
+    "description": "Actualités et avis exemples pour la section.",
     "heading": "Actualités",
     "lead": "Tant que des actualités réelles ne sont pas publiées, seuls la mise en page et des exemples apparaissent."
   },
@@ -131,7 +131,7 @@
     "devNote": "Aucune authentification ni stockage réel ici."
   },
   "contact": {
-    "title": "Contacter l’unité alpine",
+    "title": "Contacter la section alpine",
     "description": "Chemin de contact exemple jusqu’aux détails confirmés.",
     "heading": "Contact",
     "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
@@ -168,7 +168,7 @@
     }
   },
   "footer": {
-    "rights": "Unité alpine · École d’escalade de Téhéran",
+    "rights": "Section alpine · École de montagne de Téhéran",
     "photoCredit": "Photo Tochal : Safa Daneshvar (CC BY-SA 4.0)",
     "suite": "Suite de l’école"
   },

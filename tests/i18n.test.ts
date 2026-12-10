@@ -67,4 +67,33 @@ describe("translation catalogs", () => {
       ]),
     );
   });
+
+  it("uses glossary section labels, not unit/Einheit wrappers", () => {
+    const fa = getMessages("fa");
+    const en = getMessages("en");
+    const ar = getMessages("ar");
+    const fr = getMessages("fr");
+    const de = getMessages("de");
+    expect(fa.meta.shortName).toBe("بخش آلپی");
+    expect(fa.nav.archive).toContain("دفترچه مسیر");
+    expect(fa.disciplines.big.title).toContain("دیواره‌نوردی");
+    expect(en.meta.shortName).toBe("Alpine section");
+    expect(en.disciplines.big.title).toMatch(/Big wall/i);
+    expect(en.disciplines.mixed.title).toBe("Mixed climbing");
+    expect(ar.meta.shortName).toBe("القسم الألبي");
+    expect(ar.disciplines.drytool.title).toMatch(/الدراي تولينغ/);
+    expect(ar.disciplines.big.title).toMatch(/الجدران الكبيرة/);
+    expect(fr.meta.shortName).toBe("Section alpine");
+    expect(fr.meta.siteName).not.toMatch(/unité/i);
+    expect(de.meta.shortName).toBe("Alpin-Fachbereich");
+    expect(de.meta.motherName).toContain("Bergsteigerschule");
+    expect(de.disciplines.big.title).toMatch(/Bigwall|Mehrseillängen/);
+    for (const locale of locales) {
+      const blob = JSON.stringify(getMessages(locale));
+      expect(blob).not.toMatch(/\bAlpine unit\b/);
+      expect(blob).not.toMatch(/Alpin-Einheit/);
+      expect(blob).not.toMatch(/واحد آلپی/);
+      expect(blob).not.toMatch(/الوحدة الألبية/);
+    }
+  });
 });

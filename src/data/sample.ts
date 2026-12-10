@@ -209,11 +209,11 @@ export const sampleNews = [
     id: "news-1",
     sample: true,
     titles: {
-      fa: "خبر نمونه: بازطراحی سایت واحد آلپی",
-      en: "Sample news: Alpine unit site rebuild",
-      ar: "خبر نموذجي: إعادة بناء موقع الوحدة الألبية",
-      fr: "Actu exemple : refonte du site de l’unité alpine",
-      de: "Beispiel-News: Rebuild der Alpin-Einheiten-Website",
+      fa: "خبر نمونه: بازطراحی سایت بخش آلپی",
+      en: "Sample news: Alpine section site rebuild",
+      ar: "خبر نموذجي: إعادة بناء موقع القسم الألبي",
+      fr: "Actu exemple : refonte du site de la section alpine",
+      de: "Beispiel-News: Rebuild der Alpin-Fachbereich-Website",
     },
     dates: {
       fa: "تاریخ نمونه",

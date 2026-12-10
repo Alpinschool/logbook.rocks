@@ -1,14 +1,14 @@
 {
   "meta": {
-    "siteName": "Alpin-Einheit — Teheraner Kletterschule",
+    "siteName": "Alpin-Fachbereich — Teheraner Bergsteigerschule",
     "siteTagline": "Bergsteigen, Eis, Drytooling und Erfahrungsarchiv",
-    "shortName": "Alpin-Einheit",
-    "motherName": "Teheraner Kletterschule",
+    "shortName": "Alpin-Fachbereich",
+    "motherName": "Teheraner Bergsteigerschule",
     "motherUrl": "https://climbingschool.ir"
   },
   "nav": {
     "home": "Start",
-    "about": "Über die Einheit",
+    "about": "Über den Fachbereich",
     "disciplines": "Disziplinen",
     "courses": "Kurse",
     "programs": "Programme & Events",
@@ -35,31 +35,31 @@
     "noResults": "Keine Treffer für diese Suche."
   },
   "home": {
-    "title": "Alpin-Einheit",
-    "description": "Alpin-Einheit der Teheraner Kletterschule: Bergsteigen, Eisklettern, Drytooling, große und gemischte Touren, mit Berichten und Routenlog.",
-    "heroTitle": "Alpin-Einheit",
-    "heroLead": "Alpine Ausbildung und Tourenprogramme, Routenlog und Tourenberichte sowie ein Erfahrungsarchiv — abgestimmt auf die Teheraner Kletterschule.",
+    "title": "Alpin-Fachbereich",
+    "description": "Alpin-Fachbereich der Teheraner Bergsteigerschule: Bergsteigen, Eisklettern, Drytooling, Bigwall / große Mehrseillängen und Mixedklettern, mit Tourenberichten und Tourenbuch.",
+    "heroTitle": "Alpin-Fachbereich",
+    "heroLead": "Alpine Ausbildung und Tourenprogramme, Tourenbuch und Tourenberichte sowie ein Erfahrungsarchiv — abgestimmt auf die Teheraner Bergsteigerschule.",
     "ctaDisciplines": "Disziplinen",
     "ctaArchive": "Archiv & Routenlog",
     "ctaPrograms": "Tourenprogramme",
-    "disciplinesHeading": "Disziplinen dieser Einheit",
-    "disciplinesLead": "Bergsteigen, Eisklettern, Drytooling, große Touren und Mixed-Touren.",
+    "disciplinesHeading": "Disziplinen dieses Fachbereichs",
+    "disciplinesLead": "Bergsteigen, Eisklettern, Drytooling, Bigwall / große Mehrseillängen und Mixedklettern.",
     "archiveHeading": "Berichte, Routenlog und Erfahrungsarchiv",
     "archiveLead": "Das Design hält klaren Raum für Tourenberichte, Routenlogs und das Blättern in Erfahrungen. Live-Einreichung bleibt Beispiel / bereit zur Entwicklung.",
     "valuesHeading": "Werte, die wir üben",
     "valuesLead": "Wir zeigen Werte mit praktischen Beispielen in Alpin-Programmen — nicht nur mit Slogans."
   },
   "about": {
-    "title": "Über die Alpin-Einheit",
-    "description": "Einordnung der Alpin-Einheit in der Teheraner Kletterschule.",
-    "heading": "Über die Alpin-Einheit",
-    "lead": "Diese Einheit fokussiert Alpinismus, Eis, Drytooling sowie große/mixed Touren und verlinkt zur Mutterseite.",
-    "body1": "Neben Kursen plant die Einheit Tourenprogramme und Events und hält eine Struktur für Berichtsarchive und Routenlogs bereit.",
+    "title": "Über den Alpin-Fachbereich",
+    "description": "Einordnung des Alpin-Fachbereichs in der Teheraner Bergsteigerschule.",
+    "heading": "Über den Alpin-Fachbereich",
+    "lead": "Dieser Fachbereich fokussiert Alpinismus, Eis, Drytooling sowie Bigwall / Mixedklettern und verlinkt zur Mutterseite.",
+    "body1": "Neben Kursen plant der Fachbereich Tourenprogramme und Events und hält eine Struktur für Tourenberichte und Tourenbuch bereit.",
     "body2": "Bis echte Angaben bestätigt sind, bleiben Kurse, Daten, Preise und Kontakte als Beispiel markiert."
   },
   "disciplines": {
-    "title": "Disziplinen der Alpin-Einheit",
-    "description": "Bergsteigen, Eis, Drytooling, große Touren und Mixed.",
+    "title": "Disziplinen des Alpin-Fachbereichs",
+    "description": "Bergsteigen, Eis, Drytooling, Bigwall / große Mehrseillängen und Mixedklettern.",
     "heading": "Disziplinen",
     "lead": "Jede Disziplin behält ihren Ausbildungs- und Programmfokus; operative Details bleiben Beispiele.",
     "mountaineering": {
@@ -75,17 +75,17 @@
       "body": "Werkzeugpraxis am trockenen Fels als Brücke zu Mixed und Winter — Beispielintro."
     },
     "big": {
-      "title": "Große Touren",
-      "body": "Planung und Durchführung langer alpiner Mehrseillängen — technische Details noch Beispiel."
+      "title": "Bigwall / große Mehrseillängen",
+      "body": "Planung und Durchführung langer alpiner Mehrseillängen und Bigwall-Ziele — technische Details noch Beispiel."
     },
     "mixed": {
-      "title": "Mixed-Touren",
+      "title": "Mixedklettern",
       "body": "Fels, Eis und Werkzeuge im Mixed-Gelände — struktureller Beispieltext."
     }
   },
   "courses": {
     "title": "Alpine Kurse",
-    "description": "Beispielkurse der Alpin-Einheit (ersetzbar).",
+    "description": "Beispielkurse des Alpin-Fachbereichs (ersetzbar).",
     "heading": "Kurse und Ausbildungsprogramme",
     "lead": "Die Liste unten ist Beispielinhalt; Niveau, Daten, Preis und Kapazität sind nicht endgültig."
   },
@@ -93,7 +93,7 @@
     "title": "Tourenprogramme und Events",
     "description": "Beispielhafte alpine Programme und Events (ersetzbar).",
     "heading": "Programme und Events",
-    "lead": "Touren und Events der Alpin-Einheit; operative Details bleiben bis zur Bestätigung Beispiele.",
+    "lead": "Touren und Events des Alpin-Fachbereichs; operative Details bleiben bis zur Bestätigung Beispiele.",
     "howToJoin": "So nehmen Sie an einem Programm teil",
     "howToJoinBody": "Wenn ein echter Aufruf erscheint, stehen hier Anforderungen, technisches Niveau und Kapazität. Aktuell nur ein Beispielkontakt.",
     "events": "Beispiel-Events"
@@ -105,8 +105,8 @@
     "lead": "Berichte erscheinen nach Abschluss der Programme. Die Einträge unten zeigen nur die Struktur."
   },
   "news": {
-    "title": "News der Alpin-Einheit",
-    "description": "Beispiel-News und Hinweise der Einheit.",
+    "title": "News des Alpin-Fachbereichs",
+    "description": "Beispiel-News und Hinweise des Fachbereichs.",
     "heading": "News",
     "lead": "Bis echte News erscheinen, sind nur Layout und Beispiele sichtbar."
   },
@@ -131,7 +131,7 @@
     "devNote": "Hier läuft keine echte Authentifizierung oder Speicherung."
   },
   "contact": {
-    "title": "Kontakt Alpin-Einheit",
+    "title": "Kontakt Alpin-Fachbereich",
     "description": "Beispielkontakt bis bestätigte Angaben vorliegen.",
     "heading": "Kontakt",
     "lead": "Das Formular validiert nur im Browser und ist nicht an einen Live-Dienst angebunden.",
@@ -168,7 +168,7 @@
     }
   },
   "footer": {
-    "rights": "Alpin-Einheit · Teheraner Kletterschule",
+    "rights": "Alpin-Fachbereich · Teheraner Bergsteigerschule",
     "photoCredit": "Tochal-Hintergrundfoto: Safa Daneshvar (CC BY-SA 4.0)",
     "suite": "Schul-Suite"
   },
