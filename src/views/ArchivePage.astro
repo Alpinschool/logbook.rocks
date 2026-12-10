@@ -1,0 +1,57 @@
+---
+import SampleBadge from "../components/SampleBadge.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { sampleReports, sampleRoutes } from "../data/sample";
+import { getMessages, localePath, type Locale } from "../lib/i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+---
+<BaseLayout locale={locale} route="archive" title={t.archive.title} description={t.archive.description}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.archive.heading}</h1>
+      <p class="tcs-lead">{t.archive.lead}</p>
+      <p class="tcs-notice">{t.sample.notice}</p>
+
+      <h2>{t.nav.reports}</h2>
+      {
+        sampleReports.length === 0 ? (
+          <div class="tcs-status">
+            <p>{t.states.empty}</p>
+            <p>{t.archive.emptyHint}</p>
+          </div>
+        ) : (
+          <div class="tcs-grid-3">
+            {sampleReports.map((report) => (
+              <article class="tcs-card">
+                <div class="item-meta"><SampleBadge t={t} /></div>
+                <h3>{report.titles[locale]}</h3>
+                <p class="tcs-lead">{report.summaries[locale]}</p>
+              </article>
+            ))}
+          </div>
+        )
+      }
+
+      <h2>{t.archive.routesHeading}</h2>
+      <p class="tcs-lead">{t.archive.routesLead}</p>
+      <div class="tcs-grid-3">
+        {
+          sampleRoutes.map((route) => (
+            <article class="tcs-card">
+              <div class="item-meta"><SampleBadge t={t} /></div>
+              <h3>{route.titles[locale]}</h3>
+              <p class="tcs-lead">{route.meta[locale]}</p>
+            </article>
+          ))
+        }
+      </div>
+
+      <div class="hero-actions" style="margin-top: 1.5rem;">
+        <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "account")}>{t.archive.submitCta}</a>
+        <span class="tcs-dev">{t.sample.devBadge}</span>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

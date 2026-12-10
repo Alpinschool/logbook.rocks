@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "siteName": "Unité alpine — École d’escalade de Téhéran",
+    "siteTagline": "Alpinisme, glace, dry-tooling et archives d’expérience",
+    "shortName": "Unité alpine",
+    "motherName": "École d’escalade de Téhéran",
+    "motherUrl": "https://climbingschool.ir"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos de l’unité",
+    "disciplines": "Disciplines",
+    "courses": "Cours",
+    "programs": "Programmes et événements",
+    "reports": "Comptes rendus",
+    "news": "Actualités",
+    "archive": "Archives et carnet de voies",
+    "contact": "Contact",
+    "account": "Compte exemple",
+    "menu": "Menu",
+    "skip": "Aller au contenu",
+    "language": "Langue",
+    "mother": "Site mère"
+  },
+  "sample": {
+    "badge": "Données exemples",
+    "notice": "Cette section utilise un contenu exemple clairement marqué, remplaçable, et n’est pas définitive tant qu’elle n’est pas confirmée.",
+    "devBadge": "Prêt pour le développement"
+  },
+  "states": {
+    "loading": "Chargement…",
+    "empty": "Rien à afficher pour l’instant.",
+    "error": "Échec du chargement.",
+    "retry": "Réessayer",
+    "noResults": "Aucun résultat pour cette recherche."
+  },
+  "home": {
+    "title": "Unité alpine",
+    "description": "Unité alpine de l’École d’escalade de Téhéran : alpinisme, cascade de glace, dry-tooling, grandes courses et mixtes, avec comptes rendus et carnet de voies.",
+    "heroTitle": "Unité alpine",
+    "heroLead": "Formation et programmes alpins, carnet de voies et comptes rendus d’ascension, archive d’expérience — alignés sur l’École d’escalade de Téhéran.",
+    "ctaDisciplines": "Disciplines",
+    "ctaArchive": "Archives et carnet",
+    "ctaPrograms": "Programmes de course",
+    "disciplinesHeading": "Disciplines de cette unité",
+    "disciplinesLead": "Alpinisme, cascade de glace, dry-tooling, grandes courses et courses mixtes.",
+    "archiveHeading": "Comptes rendus, carnet de voies et archive",
+    "archiveLead": "Le design réserve un espace clair aux comptes rendus, au carnet de voies et à la consultation des expériences. La soumission réelle reste un exemple / prêt pour le développement.",
+    "valuesHeading": "Valeurs que nous pratiquons",
+    "valuesLead": "Nous montrons les valeurs par des exemples concrets dans les programmes alpins."
+  },
+  "about": {
+    "title": "À propos de l’unité alpine",
+    "description": "Place de l’unité alpine au sein de l’École d’escalade de Téhéran.",
+    "heading": "À propos de l’unité alpine",
+    "lead": "Cette unité se concentre sur l’alpinisme, la glace, le dry-tooling et les grandes courses / mixtes, et renvoie au site mère.",
+    "body1": "Au-delà des cours, l’unité planifie des programmes et événements, et prépare une structure pour archives de comptes rendus et carnet de voies.",
+    "body2": "Tant que les détails réels ne sont pas confirmés, cours, dates, prix et contacts restent marqués comme exemples."
+  },
+  "disciplines": {
+    "title": "Disciplines de l’unité alpine",
+    "description": "Alpinisme, glace, dry-tooling, grandes courses et mixtes.",
+    "heading": "Disciplines",
+    "lead": "Chaque discipline garde son focus formation et programmes ; les détails opérationnels restent des exemples.",
+    "mountaineering": {
+      "title": "Alpinisme",
+      "body": "Déplacement en montagne avec compétences alpines, orientation et gestion du risque — intro exemple."
+    },
+    "ice": {
+      "title": "Cascade de glace",
+      "body": "Formation sur glace de cascade et lignes pédagogiques — texte exemple remplaçable."
+    },
+    "drytool": {
+      "title": "Dry-tooling",
+      "body": "Pratique des outils sur rocher sec comme pont vers le mixte et l’hiver — intro exemple."
+    },
+    "big": {
+      "title": "Grandes courses",
+      "body": "Planification et réalisation d’objectifs alpins longs multipitch — détails techniques encore exemples."
+    },
+    "mixed": {
+      "title": "Courses mixtes",
+      "body": "Combiner rocher, glace et outils sur terrain mixte — texte de structure exemple."
+    }
+  },
+  "courses": {
+    "title": "Cours alpins",
+    "description": "Cours exemples pour l’unité alpine (remplaçables).",
+    "heading": "Cours et programmes éducatifs",
+    "lead": "La liste ci-dessous est un exemple ; niveau, dates, prix et capacité ne sont pas définitifs."
+  },
+  "programs": {
+    "title": "Programmes de course et événements",
+    "description": "Programmes et événements alpins exemples (remplaçables).",
+    "heading": "Programmes et événements",
+    "lead": "Courses et événements pour l’unité alpine ; détails opérationnels encore exemples.",
+    "howToJoin": "Comment rejoindre un programme",
+    "howToJoinBody": "Lorsqu’un appel réel sera publié, prérequis, niveau technique et capacité apparaîtront ici. Pour l’instant seul un contact exemple est montré.",
+    "events": "Événements exemples"
+  },
+  "reports": {
+    "title": "Comptes rendus d’ascension",
+    "description": "Structure exemple pour comptes rendus et archive d’expérience.",
+    "heading": "Comptes rendus",
+    "lead": "Les comptes rendus sont publiés après les programmes. Les éléments ci-dessous illustrent seulement la structure."
+  },
+  "news": {
+    "title": "Actualités de l’unité alpine",
+    "description": "Actualités et avis exemples pour l’unité.",
+    "heading": "Actualités",
+    "lead": "Tant que des actualités réelles ne sont pas publiées, seuls la mise en page et des exemples apparaissent."
+  },
+  "archive": {
+    "title": "Archive d’expérience et carnet de voies",
+    "description": "Vue exemple pour comptes rendus archivés, voies et expérience alpine.",
+    "heading": "Archives et carnet de voies",
+    "lead": "Cette section montre le modèle d’archive, des entrées de voies exemples et des liens vers les comptes rendus.",
+    "routesHeading": "Voies enregistrées (exemple)",
+    "routesLead": "Le carnet réel s’activera une fois l’infrastructure connectée ; les éléments ci-dessous sont seulement structure UI.",
+    "emptyHint": "Quand un compte rendu confirmé existera, une liste filtrable par discipline et saison apparaîtra ici.",
+    "submitCta": "Envoyer un compte rendu (exemple / prêt pour le développement)"
+  },
+  "account": {
+    "title": "Compte exemple",
+    "description": "Inscription, connexion et envoi de comptes rendus en exemples / prêts pour le développement.",
+    "heading": "Compte et envoi de comptes rendus",
+    "lead": "Inscription, connexion et envoi ne sont pas en ligne. Cette page montre seulement un modèle prêt pour le développement.",
+    "login": "Connexion exemple",
+    "register": "Inscription exemple",
+    "submitReport": "Envoi de compte rendu exemple",
+    "devNote": "Aucune authentification ni stockage réel ici."
+  },
+  "contact": {
+    "title": "Contacter l’unité alpine",
+    "description": "Chemin de contact exemple jusqu’aux détails confirmés.",
+    "heading": "Contact",
+    "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
+    "name": "Nom",
+    "email": "E-mail",
+    "message": "Message",
+    "submit": "Envoyer l’exemple",
+    "success": "Accepté localement (envoi réel pas encore activé).",
+    "emailError": "Saisissez un e-mail valide.",
+    "required": "Ce champ est obligatoire.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Adresse et téléphone réels apparaîtront ici après confirmation."
+  },
+  "values": {
+    "nature": {
+      "title": "Protéger la nature",
+      "example": "Chaque appel de programme alpin exemple inclut un guide de conduite en montagne et un plan déchets."
+    },
+    "travel": {
+      "title": "Voyage à faible impact",
+      "example": "Les programmes examinent l’impact des déplacements, du camp et du matériel glace/alpin et favorisent des options plus légères."
+    },
+    "access": {
+      "title": "Accessibilité et inclusion",
+      "example": "Prérequis techniques, niveau et listes de matériel sont rédigés clairement pour permettre un choix éclairé."
+    },
+    "solidarity": {
+      "title": "Solidarité et respect",
+      "example": "La coopération avec les communautés locales de voie et le respect de la culture hôte font partie de la checklist."
+    },
+    "fairness": {
+      "title": "Équité et responsabilité partagée",
+      "example": "Capacité et rôles exemples sont annoncés ouvertement ; le débrief collectif fait partie de l’apprentissage."
+    }
+  },
+  "footer": {
+    "rights": "Unité alpine · École d’escalade de Téhéran",
+    "photoCredit": "Photo Tochal : Safa Daneshvar (CC BY-SA 4.0)",
+    "suite": "Suite de l’école"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "heading": "404",
+    "lead": "Ce chemin n’existe pas ou a été déplacé.",
+    "home": "Retour à l’accueil"
+  }
+}

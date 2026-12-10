@@ -1,0 +1,31 @@
+---
+import SampleBadge from "../components/SampleBadge.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { disciplineKeys } from "../data/sample";
+import { getMessages, type Locale } from "../lib/i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+---
+<BaseLayout locale={locale} route="disciplines" title={t.disciplines.title} description={t.disciplines.description}>
+  <section class="page-hero">
+    <div class="tcs-container">
+      <h1>{t.disciplines.heading}</h1>
+      <p class="tcs-lead">{t.disciplines.lead}</p>
+      <p class="tcs-notice">{t.sample.notice}</p>
+      <div class="discipline-list">
+        {
+          disciplineKeys.map((key) => (
+            <article id={key}>
+              <div class="item-meta">
+                <h2>{t.disciplines[key].title}</h2>
+                <SampleBadge t={t} />
+              </div>
+              <p>{t.disciplines[key].body}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+</BaseLayout>

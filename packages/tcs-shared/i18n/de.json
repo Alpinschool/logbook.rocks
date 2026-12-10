@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "siteName": "Alpin-Einheit — Teheraner Kletterschule",
+    "siteTagline": "Bergsteigen, Eis, Drytooling und Erfahrungsarchiv",
+    "shortName": "Alpin-Einheit",
+    "motherName": "Teheraner Kletterschule",
+    "motherUrl": "https://climbingschool.ir"
+  },
+  "nav": {
+    "home": "Start",
+    "about": "Über die Einheit",
+    "disciplines": "Disziplinen",
+    "courses": "Kurse",
+    "programs": "Programme & Events",
+    "reports": "Berichte",
+    "news": "News",
+    "archive": "Archiv & Routenlog",
+    "contact": "Kontakt",
+    "account": "Beispielkonto",
+    "menu": "Menü",
+    "skip": "Zum Inhalt springen",
+    "language": "Sprache",
+    "mother": "Mutterseite"
+  },
+  "sample": {
+    "badge": "Beispieldaten",
+    "notice": "Dieser Abschnitt nutzt klar markierte, ersetzbare Beispieldaten und ist erst nach Bestätigung endgültig.",
+    "devBadge": "Bereit zur Entwicklung"
+  },
+  "states": {
+    "loading": "Wird geladen…",
+    "empty": "Noch nichts anzuzeigen.",
+    "error": "Laden fehlgeschlagen.",
+    "retry": "Erneut versuchen",
+    "noResults": "Keine Treffer für diese Suche."
+  },
+  "home": {
+    "title": "Alpin-Einheit",
+    "description": "Alpin-Einheit der Teheraner Kletterschule: Bergsteigen, Eisklettern, Drytooling, große und gemischte Touren, mit Berichten und Routenlog.",
+    "heroTitle": "Alpin-Einheit",
+    "heroLead": "Alpine Ausbildung und Tourenprogramme, Routenlog und Tourenberichte sowie ein Erfahrungsarchiv — abgestimmt auf die Teheraner Kletterschule.",
+    "ctaDisciplines": "Disziplinen",
+    "ctaArchive": "Archiv & Routenlog",
+    "ctaPrograms": "Tourenprogramme",
+    "disciplinesHeading": "Disziplinen dieser Einheit",
+    "disciplinesLead": "Bergsteigen, Eisklettern, Drytooling, große Touren und Mixed-Touren.",
+    "archiveHeading": "Berichte, Routenlog und Erfahrungsarchiv",
+    "archiveLead": "Das Design hält klaren Raum für Tourenberichte, Routenlogs und das Blättern in Erfahrungen. Live-Einreichung bleibt Beispiel / bereit zur Entwicklung.",
+    "valuesHeading": "Werte, die wir üben",
+    "valuesLead": "Wir zeigen Werte mit praktischen Beispielen in Alpin-Programmen — nicht nur mit Slogans."
+  },
+  "about": {
+    "title": "Über die Alpin-Einheit",
+    "description": "Einordnung der Alpin-Einheit in der Teheraner Kletterschule.",
+    "heading": "Über die Alpin-Einheit",
+    "lead": "Diese Einheit fokussiert Alpinismus, Eis, Drytooling sowie große/mixed Touren und verlinkt zur Mutterseite.",
+    "body1": "Neben Kursen plant die Einheit Tourenprogramme und Events und hält eine Struktur für Berichtsarchive und Routenlogs bereit.",
+    "body2": "Bis echte Angaben bestätigt sind, bleiben Kurse, Daten, Preise und Kontakte als Beispiel markiert."
+  },
+  "disciplines": {
+    "title": "Disziplinen der Alpin-Einheit",
+    "description": "Bergsteigen, Eis, Drytooling, große Touren und Mixed.",
+    "heading": "Disziplinen",
+    "lead": "Jede Disziplin behält ihren Ausbildungs- und Programmfokus; operative Details bleiben Beispiele.",
+    "mountaineering": {
+      "title": "Bergsteigen",
+      "body": "Gebirgsbewegung mit alpinen Fertigkeiten, Navigation und Risikomanagement — Beispielintro."
+    },
+    "ice": {
+      "title": "Eisklettern",
+      "body": "Ausbildung an Wasserfalleis und pädagogischen Eislinien — ersetzbarer Beispieltext."
+    },
+    "drytool": {
+      "title": "Drytooling",
+      "body": "Werkzeugpraxis am trockenen Fels als Brücke zu Mixed und Winter — Beispielintro."
+    },
+    "big": {
+      "title": "Große Touren",
+      "body": "Planung und Durchführung langer alpiner Mehrseillängen — technische Details noch Beispiel."
+    },
+    "mixed": {
+      "title": "Mixed-Touren",
+      "body": "Fels, Eis und Werkzeuge im Mixed-Gelände — struktureller Beispieltext."
+    }
+  },
+  "courses": {
+    "title": "Alpine Kurse",
+    "description": "Beispielkurse der Alpin-Einheit (ersetzbar).",
+    "heading": "Kurse und Ausbildungsprogramme",
+    "lead": "Die Liste unten ist Beispielinhalt; Niveau, Daten, Preis und Kapazität sind nicht endgültig."
+  },
+  "programs": {
+    "title": "Tourenprogramme und Events",
+    "description": "Beispielhafte alpine Programme und Events (ersetzbar).",
+    "heading": "Programme und Events",
+    "lead": "Touren und Events der Alpin-Einheit; operative Details bleiben bis zur Bestätigung Beispiele.",
+    "howToJoin": "So nehmen Sie an einem Programm teil",
+    "howToJoinBody": "Wenn ein echter Aufruf erscheint, stehen hier Anforderungen, technisches Niveau und Kapazität. Aktuell nur ein Beispielkontakt.",
+    "events": "Beispiel-Events"
+  },
+  "reports": {
+    "title": "Tourenberichte",
+    "description": "Beispielstruktur für Tourenberichte und Erfahrungsarchiv.",
+    "heading": "Berichte",
+    "lead": "Berichte erscheinen nach Abschluss der Programme. Die Einträge unten zeigen nur die Struktur."
+  },
+  "news": {
+    "title": "News der Alpin-Einheit",
+    "description": "Beispiel-News und Hinweise der Einheit.",
+    "heading": "News",
+    "lead": "Bis echte News erscheinen, sind nur Layout und Beispiele sichtbar."
+  },
+  "archive": {
+    "title": "Erfahrungsarchiv und Routenlog",
+    "description": "Beispielansicht für archivierte Berichte, Routen und alpine Erfahrung.",
+    "heading": "Archiv und Routenlog",
+    "lead": "Dieser Abschnitt zeigt das Muster für Erfahrungsarchiv, Beispielrouten und Links zu Berichten.",
+    "routesHeading": "Geloggte Routen (Beispiel)",
+    "routesLead": "Live-Routenlog startet nach Anbindung der Infrastruktur; Einträge unten sind nur UI-Struktur.",
+    "emptyHint": "Wenn ein bestätigter Bericht vorliegt, erscheint hier eine filterbare Liste nach Disziplin und Saison.",
+    "submitCta": "Bericht einreichen (Beispiel / bereit zur Entwicklung)"
+  },
+  "account": {
+    "title": "Beispielkonto",
+    "description": "Registrierung, Login und Berichtseinreichung als Beispiel / bereit zur Entwicklung.",
+    "heading": "Konto und Berichtseinreichung",
+    "lead": "Registrierung, Login und Einreichung sind nicht live. Diese Seite zeigt nur ein entwicklungsbereites Muster.",
+    "login": "Beispiel-Login",
+    "register": "Beispiel-Registrierung",
+    "submitReport": "Beispiel-Bericht senden",
+    "devNote": "Hier läuft keine echte Authentifizierung oder Speicherung."
+  },
+  "contact": {
+    "title": "Kontakt Alpin-Einheit",
+    "description": "Beispielkontakt bis bestätigte Angaben vorliegen.",
+    "heading": "Kontakt",
+    "lead": "Das Formular validiert nur im Browser und ist nicht an einen Live-Dienst angebunden.",
+    "name": "Name",
+    "email": "E-Mail",
+    "message": "Nachricht",
+    "submit": "Beispiel senden",
+    "success": "Lokal akzeptiert (echte Zustellung noch nicht aktiv).",
+    "emailError": "Gültige E-Mail eingeben.",
+    "required": "Dieses Feld ist erforderlich.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Echte Adresse und Telefon erscheinen hier nach Bestätigung."
+  },
+  "values": {
+    "nature": {
+      "title": "Natur schützen",
+      "example": "Jeder Beispiel-Aufruf für Alpin-Programme enthält einen Gebirgsverhaltensleitfaden und einen Abfallplan."
+    },
+    "travel": {
+      "title": "Reise mit geringem Impact",
+      "example": "Programme prüfen Reise-, Lager- und Eis/Alpin-Ausrüstungsimpact und bevorzugen schonendere Optionen."
+    },
+    "access": {
+      "title": "Zugänglichkeit und Inklusion",
+      "example": "Technische Voraussetzungen, Niveau und Ausrüstungslisten sind klar formuliert für informierte Entscheidungen."
+    },
+    "solidarity": {
+      "title": "Solidarität und Respekt",
+      "example": "Zusammenarbeit mit lokalen Routengemeinschaften und Respekt vor der Gastkultur stehen in der Ablauf-Checkliste."
+    },
+    "fairness": {
+      "title": "Fairness und gemeinsame Verantwortung",
+      "example": "Beispielkapazität und Rollen werden offen genannt; gemeinsames Debrief nach der Tour ist Teil des Lernens."
+    }
+  },
+  "footer": {
+    "rights": "Alpin-Einheit · Teheraner Kletterschule",
+    "photoCredit": "Tochal-Hintergrundfoto: Safa Daneshvar (CC BY-SA 4.0)",
+    "suite": "Schul-Suite"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "heading": "404",
+    "lead": "Dieser Pfad existiert nicht oder wurde verschoben.",
+    "home": "Zur Startseite"
+  }
+}
