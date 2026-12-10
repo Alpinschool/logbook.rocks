@@ -36,7 +36,7 @@
   },
   "home": {
     "title": "Alpin-Fachbereich",
-    "description": "Alpin-Fachbereich der Teheraner Bergsteigerschule: Bergsteigen, Eisklettern, Drytooling, Bigwall / große Mehrseillängen und Mixedklettern, mit Tourenberichten und Tourenbuch.",
+    "description": "Alpin-Fachbereich der Teheraner Bergsteigerschule: technisches Bergsteigen, Eisklettern, Drytooling, Bigwall und Mixedklettern, mit Tourenbuch und Tourberichten.",
     "heroTitle": "Alpin-Fachbereich",
     "heroLead": "Alpine Ausbildung und Tourenprogramme, Tourenbuch und Tourenberichte sowie ein Erfahrungsarchiv — abgestimmt auf die Teheraner Bergsteigerschule.",
     "ctaDisciplines": "Disziplinen",
@@ -54,7 +54,7 @@
     "description": "Einordnung des Alpin-Fachbereichs in der Teheraner Bergsteigerschule.",
     "heading": "Über den Alpin-Fachbereich",
     "lead": "Dieser Fachbereich fokussiert Alpinismus, Eis, Drytooling sowie Bigwall / Mixedklettern und verlinkt zur Mutterseite.",
-    "body1": "Neben Kursen plant der Fachbereich Tourenprogramme und Events und hält eine Struktur für Tourenberichte und Tourenbuch bereit.",
+    "body1": "Diese Seite ordnet nur den Alpin-Fachbereich ein; die volle Schulvorstellung, Werte und Bibliothek stehen auf der Mutterseite.",
     "body2": "Bis echte Angaben bestätigt sind, bleiben Kurse, Daten, Preise und Kontakte als Beispiel markiert."
   },
   "disciplines": {
@@ -95,7 +95,7 @@
     "heading": "Programme und Events",
     "lead": "Touren und Events des Alpin-Fachbereichs; operative Details bleiben bis zur Bestätigung Beispiele.",
     "howToJoin": "So nehmen Sie an einem Programm teil",
-    "howToJoinBody": "Wenn ein echter Aufruf erscheint, stehen hier Anforderungen, technisches Niveau und Kapazität. Aktuell nur ein Beispielkontakt.",
+    "howToJoinBody": "Die Teilnahme an Schulprogrammen steht auf der Mutterseite; hier bleibt nur ein Beispielkontakt des Alpin-Fachbereichs.",
     "events": "Beispiel-Events"
   },
   "reports": {
@@ -134,7 +134,7 @@
     "title": "Kontakt Alpin-Fachbereich",
     "description": "Beispielkontakt bis bestätigte Angaben vorliegen.",
     "heading": "Kontakt",
-    "lead": "Das Formular validiert nur im Browser und ist nicht an einen Live-Dienst angebunden.",
+    "lead": "Der allgemeine Schulkontakt läuft über die Mutterseite. Das Formular unten ist ein lokales Beispiel des Alpin-Fachbereichs ohne Live-Versand.",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
@@ -177,5 +177,25 @@
     "heading": "404",
     "lead": "Dieser Pfad existiert nicht oder wurde verschoben.",
     "home": "Zur Startseite"
+  },
+  "cross": {
+    "valuesSummary": "Schulweite Werte — Naturschutz, reisen mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen mit praktischen Beispielen auf der Mutterseite.",
+    "valuesLink": "Werte und über die Schule",
+    "aboutSchoolLink": "Über die Teheraner Bergsteigerschule",
+    "howToJoinSummary": "Wie man an Schulprogrammen teilnimmt, steht auf der Mutterseite; hier nur Beispielprogramme des Alpin-Fachbereichs.",
+    "howToJoinLink": "Tourenprogramme auf der Mutterseite",
+    "coursesSchoolSummary": "Allgemeine Schulkurse stehen auf der Mutterseite; die Einträge unten sind Beispiele des Alpin-Fachbereichs.",
+    "coursesSchoolLink": "Schulkurse",
+    "librarySummary": "Die Skriptenbibliothek liegt auf der Mutterseite.",
+    "libraryLink": "Skriptenbibliothek",
+    "contactSummary": "Der allgemeine Schulkontakt läuft über die Mutterseite. Das Formular unten ist ein Beispielkontakt des Alpin-Fachbereichs ohne Live-Dienst.",
+    "contactMotherLink": "Schule kontaktieren",
+    "siblingsHeading": "Verwandte Fachbereiche",
+    "siblingSport": "Für Fels-, Hallen- und Sportklettern siehe den Fachbereich Sportklettern.",
+    "siblingSportLink": "Fachbereich Sportklettern",
+    "siblingSki": "Für Skitouren und Skibergsteigen siehe den Fachbereich Skibergsteigen.",
+    "siblingSkiLink": "Fachbereich Skibergsteigen",
+    "motherProgramsLink": "Tourenprogramme der Schule",
+    "motherReportsLink": "Tourberichte der Schule"
   }
 }

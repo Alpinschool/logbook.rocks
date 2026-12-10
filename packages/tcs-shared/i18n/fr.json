@@ -36,7 +36,7 @@
   },
   "home": {
     "title": "Section alpine",
-    "description": "Section alpine de l’École de montagne de Téhéran : alpinisme, cascade de glace, dry-tooling, grandes voies et escalade mixte, avec comptes rendus et carnet de voies.",
+    "description": "Section alpine de l’École de montagne de Téhéran : alpinisme technique, cascade de glace, dry-tooling, grandes voies et escalade mixte, avec carnet de courses et comptes rendus.",
     "heroTitle": "Section alpine",
     "heroLead": "Formation et programmes alpins, carnet de voies et comptes rendus d’ascension, archive d’expérience — alignés sur l’École de montagne de Téhéran.",
     "ctaDisciplines": "Disciplines",
@@ -54,7 +54,7 @@
     "description": "Place de la section alpine au sein de l’École de montagne de Téhéran.",
     "heading": "À propos de la section alpine",
     "lead": "Cette section se concentre sur l’alpinisme, la glace, le dry-tooling et les grandes courses / mixtes, et renvoie au site mère.",
-    "body1": "Au-delà des cours, la section planifie des programmes et événements, et prépare une structure pour archives de comptes rendus et carnet de voies.",
+    "body1": "Cette page situe seulement la section alpine ; la présentation complète de l’école, les valeurs et la bibliothèque sont sur le site mère.",
     "body2": "Tant que les détails réels ne sont pas confirmés, cours, dates, prix et contacts restent marqués comme exemples."
   },
   "disciplines": {
@@ -95,7 +95,7 @@
     "heading": "Programmes et événements",
     "lead": "Courses et événements pour la section alpine ; détails opérationnels encore exemples.",
     "howToJoin": "Comment rejoindre un programme",
-    "howToJoinBody": "Lorsqu’un appel réel sera publié, prérequis, niveau technique et capacité apparaîtront ici. Pour l’instant seul un contact exemple est montré.",
+    "howToJoinBody": "L’inscription aux programmes de l’école est sur le site mère ; seul un contact exemple de la section alpine reste ici.",
     "events": "Événements exemples"
   },
   "reports": {
@@ -134,7 +134,7 @@
     "title": "Contacter la section alpine",
     "description": "Chemin de contact exemple jusqu’aux détails confirmés.",
     "heading": "Contact",
-    "lead": "Le formulaire ne valide que côté navigateur et n’est relié à aucun service réel.",
+    "lead": "Le contact général de l’école est sur le site mère. Le formulaire ci-dessous est un exemple local de la section alpine, sans envoi réel.",
     "name": "Nom",
     "email": "E-mail",
     "message": "Message",
@@ -177,5 +177,25 @@
     "heading": "404",
     "lead": "Ce chemin n’existe pas ou a été déplacé.",
     "home": "Retour à l’accueil"
+  },
+  "cross": {
+    "valuesSummary": "Les valeurs de l’école — soin de la nature, voyage à faible impact, inclusion, solidarité et responsabilité partagée — sont publiées avec des exemples pratiques sur le site mère.",
+    "valuesLink": "Valeurs et à propos de l’école",
+    "aboutSchoolLink": "À propos de l’École de montagne de Téhéran",
+    "howToJoinSummary": "Comment rejoindre les programmes de l’école est expliqué sur le site mère ; cette page ne liste que des programmes exemples de la section alpine.",
+    "howToJoinLink": "Programmes de course sur le site mère",
+    "coursesSchoolSummary": "Les cours généraux de l’école sont sur le site mère ; les éléments ci-dessous sont des exemples de la section alpine.",
+    "coursesSchoolLink": "Cours de l’école",
+    "librarySummary": "La bibliothèque de fascicules est hébergée sur le site mère.",
+    "libraryLink": "Bibliothèque de fascicules",
+    "contactSummary": "Le contact général de l’école est sur le site mère. Le formulaire ci-dessous est un exemple de contact de la section alpine, sans service réel.",
+    "contactMotherLink": "Contacter l’école",
+    "siblingsHeading": "Sections liées",
+    "siblingSport": "Pour l’escalade sur rocher, en salle et sportive, voir la section d’escalade sportive.",
+    "siblingSportLink": "Section d’escalade sportive",
+    "siblingSki": "Pour le ski de randonnée et le ski-alpinisme, voir la section ski-alpinisme.",
+    "siblingSkiLink": "Section ski-alpinisme",
+    "motherProgramsLink": "Programmes de course de l’école",
+    "motherReportsLink": "Comptes rendus de l’école"
   }
 }

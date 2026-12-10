@@ -6,6 +6,7 @@ import {
   type Locale,
   type RouteKey,
 } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 
 interface Props {
   locale: Locale;
@@ -13,6 +14,7 @@ interface Props {
 }
 const { locale, route } = Astro.props;
 const t = getMessages(locale);
+const motherHome = suiteUrl("mother", locale, "home");
 const links: { key: RouteKey; label: string }[] = [
   { key: "disciplines", label: t.nav.disciplines },
   { key: "courses", label: t.nav.courses },
@@ -55,7 +57,7 @@ const links: { key: RouteKey; label: string }[] = [
           ))
         }
         <li>
-          <a href={t.meta.motherUrl} rel="noopener noreferrer">{t.nav.mother}</a>
+          <a href={motherHome}>{t.nav.mother}</a>
         </li>
       </ul>
       <LanguageSwitcher locale={locale} route={route} label={t.nav.language} />

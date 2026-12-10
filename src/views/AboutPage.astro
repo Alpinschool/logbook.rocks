@@ -1,9 +1,12 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getMessages, type Locale } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const motherAbout = suiteUrl("mother", locale, "about");
+const motherLibrary = suiteUrl("mother", locale, "library");
 ---
 <BaseLayout locale={locale} route="about" title={t.about.title} description={t.about.description}>
   <section class="page-hero">
@@ -12,9 +15,10 @@ const t = getMessages(locale);
       <p class="tcs-lead">{t.about.lead}</p>
       <p>{t.about.body1}</p>
       <p>{t.about.body2}</p>
-      <p class="tcs-lead">
-        <a href={t.meta.motherUrl} rel="noopener noreferrer">{t.meta.motherName}</a>
-      </p>
+      <div class="hero-actions">
+        <a class="tcs-btn tcs-btn-primary" href={motherAbout}>{t.cross.aboutSchoolLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherLibrary}>{t.cross.libraryLink}</a>
+      </div>
     </div>
   </section>
 </BaseLayout>

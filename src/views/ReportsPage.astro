@@ -3,9 +3,11 @@ import SampleBadge from "../components/SampleBadge.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleReports } from "../data/sample";
 import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const motherReports = suiteUrl("mother", locale, "reports");
 ---
 <BaseLayout locale={locale} route="reports" title={t.reports.title} description={t.reports.description}>
   <section class="page-hero">
@@ -30,6 +32,7 @@ const t = getMessages(locale);
       }
       <p class="tcs-lead" style="margin-top: 1.5rem;">
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "archive")}>{t.nav.archive}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherReports}>{t.cross.motherReportsLink}</a>
       </p>
     </div>
   </section>
