@@ -179,7 +179,7 @@ export const sampleRoutes = [
     meta: {
       fa: "رشته: کوهنوردی · درجه نمونه · GPS نمونه",
       en: "Discipline: mountaineering · sample grade · sample GPS",
-      ar: "التخصص: تسلق جبلي · درجة نموذجية · GPS نموذجي",
+      ar: "التخصص: تسلق الجبال · درجة نموذجية · GPS نموذجي",
       fr: "Discipline : alpinisme · cotation exemple · GPS exemple",
       de: "Disziplin: Bergsteigen · Beispielgrad · Beispiel-GPS",
     },
@@ -196,10 +196,10 @@ export const sampleRoutes = [
     },
     meta: {
       fa: "رشته: یخ‌نوردی · طول نمونه · بدون ادعای محل قطعی",
-      en: "Discipline: ice · sample length · no claimed venue",
-      ar: "التخصص: جليد · طول نموذجي · دون مكان مؤكد",
-      fr: "Discipline : glace · longueur exemple · lieu non affirmé",
-      de: "Disziplin: Eis · Beispiellänge · kein behaupteter Ort",
+      en: "Discipline: ice climbing · sample length · no claimed venue",
+      ar: "التخصص: تسلق الجليد · طول نموذجي · دون مكان مؤكد",
+      fr: "Discipline : cascade de glace · longueur exemple · lieu non affirmé",
+      de: "Disziplin: Eisklettern · Beispiellänge · kein behaupteter Ort",
     },
   },
 ] as const;
@@ -209,11 +209,11 @@ export const sampleNews = [
     id: "news-1",
     sample: true,
     titles: {
-      fa: "خبر نمونه: بازطراحی سایت بخش آلپی",
-      en: "Sample news: Alpine section site rebuild",
-      ar: "خبر نموذجي: إعادة بناء موقع القسم الألبي",
-      fr: "Actu exemple : refonte du site de la section alpine",
-      de: "Beispiel-News: Rebuild der Alpin-Fachbereich-Website",
+      fa: "خبر نمونه: بازطراحی سایت واحد آلپی",
+      en: "Sample news: Alpine unit site rebuild",
+      ar: "خبر نموذجي: إعادة بناء موقع الوحدة الألبية",
+      fr: "Actu exemple : refonte du site de l’unité alpine",
+      de: "Beispiel-News: Rebuild der Alpin-Einheit-Website",
     },
     dates: {
       fa: "تاریخ نمونه",

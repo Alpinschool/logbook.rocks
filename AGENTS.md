@@ -11,4 +11,4 @@ Shared design system / i18n: `docs/shared-kit.md`.
 
 Astro docs: https://docs.astro.build
 
-This repository is the Alpine section site for Tehran Climbing School (`logbook.rocks`). Do not restore the previous personal Jekyll logbook as the live product without an explicit owner request; it remains on `backup/pre-rebuild-2026-12-10`.
+This repository is the Alpine unit site for Tehran Climbing School (`logbook.rocks`). Do not restore the previous personal Jekyll logbook as the live product without an explicit owner request; it remains on `backup/pre-rebuild-2026-12-10`.

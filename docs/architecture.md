@@ -1,4 +1,4 @@
-# Alpine section architecture (`logbook.rocks`)
+# Alpine unit architecture (`logbook.rocks`)
 
 Authoritative owner brief: Project store `docs/site-brief.md`.
 

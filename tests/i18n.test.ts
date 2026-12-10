@@ -82,32 +82,42 @@ describe("translation catalogs", () => {
     }
   });
 
-  it("uses glossary section labels, not unit/Einheit wrappers", () => {
+  it("uses brief unit names and exact alpine field lists", () => {
     const fa = getMessages("fa");
     const en = getMessages("en");
     const ar = getMessages("ar");
     const fr = getMessages("fr");
     const de = getMessages("de");
-    expect(fa.meta.shortName).toBe("بخش آلپی");
+    expect(fa.meta.shortName).toBe("واحد آلپی");
     expect(fa.nav.archive).toContain("دفترچه مسیر");
-    expect(fa.disciplines.big.title).toContain("دیواره‌نوردی");
-    expect(en.meta.shortName).toBe("Alpine section");
-    expect(en.disciplines.big.title).toMatch(/Big wall/i);
-    expect(en.disciplines.mixed.title).toBe("Mixed climbing");
-    expect(ar.meta.shortName).toBe("القسم الألبي");
-    expect(ar.disciplines.drytool.title).toMatch(/الدراي تولينغ/);
-    expect(ar.disciplines.big.title).toMatch(/الجدران الكبيرة/);
-    expect(fr.meta.shortName).toBe("Section alpine");
-    expect(fr.meta.siteName).not.toMatch(/unité/i);
-    expect(de.meta.shortName).toBe("Alpin-Fachbereich");
+    expect(fa.home.disciplinesLead).toBe(
+      "کوهنوردی، یخ‌نوردی، درای‌تولینگ، صعودهای بلند، صعود ترکیبی.",
+    );
+    expect(fa.disciplines.big.title).toBe("صعودهای بلند");
+    expect(fa.disciplines.mixed.title).toBe("صعود ترکیبی");
+    expect(en.meta.shortName).toBe("Alpine unit");
+    expect(en.disciplines.big.title).toBe("big/long climbs");
+    expect(en.disciplines.mixed.title).toBe("mixed climbs");
+    expect(ar.meta.shortName).toBe("الوحدة الألبية");
+    expect(ar.disciplines.drytool.title).toBe("الدراي تولينغ");
+    expect(ar.disciplines.big.title).toBe("الصعودات الطويلة");
+    expect(fr.meta.shortName).toBe("unité alpine");
+    expect(fr.disciplines.big.title).toBe("grandes voies");
+    expect(de.meta.shortName).toBe("Alpin-Einheit");
     expect(de.meta.motherName).toContain("Bergsteigerschule");
-    expect(de.disciplines.big.title).toMatch(/Bigwall|Mehrseillängen/);
+    expect(de.disciplines.big.title).toBe("große / lange Touren");
+    expect(fa.cross.siblingSportLink).toBe("واحد سنگ‌نوردی ورزشی");
+    expect(fa.cross.siblingSkiLink).toBe("واحد کوهنوردی با اسکی");
+    expect(en.cross.siblingSportLink).toBe("Sport climbing unit");
+    expect(en.cross.siblingSkiLink).toBe("Ski mountaineering unit");
     for (const locale of locales) {
       const blob = JSON.stringify(getMessages(locale));
-      expect(blob).not.toMatch(/\bAlpine unit\b/);
-      expect(blob).not.toMatch(/Alpin-Einheit/);
-      expect(blob).not.toMatch(/واحد آلپی/);
-      expect(blob).not.toMatch(/الوحدة الألبية/);
+      expect(blob).not.toMatch(/بخش آلپی/);
+      expect(blob).not.toMatch(/\bAlpine section\b/);
+      expect(blob).not.toMatch(/Alpin-Fachbereich/);
+      expect(blob).not.toMatch(/القسم الألبي/);
+      expect(blob).not.toMatch(/Section alpine/);
+      expect(blob).not.toMatch(/دیواره‌نوردی/);
     }
   });
 });

@@ -1,14 +1,14 @@
 {
   "meta": {
-    "siteName": "Alpin-Fachbereich — Teheraner Bergsteigerschule",
-    "siteTagline": "Bergsteigen, Eis, Drytooling und Erfahrungsarchiv",
-    "shortName": "Alpin-Fachbereich",
+    "siteName": "Alpin-Einheit — Teheraner Bergsteigerschule",
+    "siteTagline": "Bergsteigen, Eisklettern, Drytooling, große / lange Touren, Mixedklettern",
+    "shortName": "Alpin-Einheit",
     "motherName": "Teheraner Bergsteigerschule",
     "motherUrl": "https://climbingschool.ir"
   },
   "nav": {
     "home": "Start",
-    "about": "Über den Fachbereich",
+    "about": "Über die Einheit",
     "disciplines": "Disziplinen",
     "courses": "Kurse",
     "programs": "Programme & Events",
@@ -24,7 +24,7 @@
   },
   "sample": {
     "badge": "Beispieldaten",
-    "notice": "Dieser Abschnitt nutzt klar markierte, ersetzbare Beispieldaten und ist erst nach Bestätigung endgültig.",
+    "notice": "Diese Einheit nutzt klar markierte, ersetzbare Beispieldaten und ist erst nach Bestätigung endgültig.",
     "devBadge": "Bereit zur Entwicklung"
   },
   "states": {
@@ -35,111 +35,111 @@
     "noResults": "Keine Treffer für diese Suche."
   },
   "home": {
-    "title": "Alpin-Fachbereich",
-    "description": "Alpin-Fachbereich der Teheraner Bergsteigerschule: technisches Bergsteigen, Eisklettern, Drytooling, Bigwall und Mixedklettern, mit Tourenbuch und Tourberichten.",
-    "heroTitle": "Alpin-Fachbereich",
-    "heroLead": "Alpine Ausbildung und Tourenprogramme, Tourenbuch und Tourenberichte sowie ein Erfahrungsarchiv — abgestimmt auf die Teheraner Bergsteigerschule.",
+    "title": "Alpin-Einheit",
+    "description": "Alpin-Einheit der Teheraner Bergsteigerschule: Bergsteigen, Eisklettern, Drytooling, große / lange Touren und Mixedklettern — mit Routenlog, Tourberichten und Erfahrungsarchiv.",
+    "heroTitle": "Alpin-Einheit",
+    "heroLead": "Ausbildung und Tourenprogramme in den Disziplinen dieser Einheit, mit Routenlog, Tourberichten und Erfahrungsarchiv — abgestimmt auf die Teheraner Bergsteigerschule.",
     "ctaDisciplines": "Disziplinen",
     "ctaArchive": "Archiv & Routenlog",
     "ctaPrograms": "Tourenprogramme",
-    "disciplinesHeading": "Disziplinen dieses Fachbereichs",
-    "disciplinesLead": "Bergsteigen, Eisklettern, Drytooling, Bigwall / große Mehrseillängen und Mixedklettern.",
+    "disciplinesHeading": "Disziplinen dieser Einheit",
+    "disciplinesLead": "Bergsteigen, Eisklettern, Drytooling, große / lange Touren, Mixedklettern.",
     "archiveHeading": "Berichte, Routenlog und Erfahrungsarchiv",
     "archiveLead": "Das Design hält klaren Raum für Tourenberichte, Routenlogs und das Blättern in Erfahrungen. Live-Einreichung bleibt Beispiel / bereit zur Entwicklung.",
     "valuesHeading": "Werte, die wir üben",
-    "valuesLead": "Wir zeigen Werte mit praktischen Beispielen in Alpin-Programmen — nicht nur mit Slogans."
+    "valuesLead": "Schulwerte werden mit praktischen Beispielen in den Programmen dieser Einheit gezeigt."
   },
   "about": {
-    "title": "Über den Alpin-Fachbereich",
-    "description": "Einordnung des Alpin-Fachbereichs in der Teheraner Bergsteigerschule.",
-    "heading": "Über den Alpin-Fachbereich",
-    "lead": "Dieser Fachbereich fokussiert Alpinismus, Eis, Drytooling sowie Bigwall / Mixedklettern und verlinkt zur Mutterseite.",
-    "body1": "Diese Seite ordnet nur den Alpin-Fachbereich ein; die volle Schulvorstellung, Werte und Bibliothek stehen auf der Mutterseite.",
+    "title": "Über die Alpin-Einheit",
+    "description": "Einordnung der Alpin-Einheit in der Teheraner Bergsteigerschule.",
+    "heading": "Über die Alpin-Einheit",
+    "lead": "Diese Einheit fokussiert Bergsteigen, Eisklettern, Drytooling, große / lange Touren und Mixedklettern und verlinkt zur Mutterseite.",
+    "body1": "Diese Seite ordnet nur die Alpin-Einheit ein; die volle Schulvorstellung, Werte und Bibliothek stehen auf der Mutterseite.",
     "body2": "Bis echte Angaben bestätigt sind, bleiben Kurse, Daten, Preise und Kontakte als Beispiel markiert."
   },
   "disciplines": {
-    "title": "Disziplinen des Alpin-Fachbereichs",
-    "description": "Bergsteigen, Eis, Drytooling, Bigwall / große Mehrseillängen und Mixedklettern.",
+    "title": "Disziplinen der Alpin-Einheit",
+    "description": "Bergsteigen, Eisklettern, Drytooling, große / lange Touren, Mixedklettern.",
     "heading": "Disziplinen",
-    "lead": "Jede Disziplin behält ihren Ausbildungs- und Programmfokus; operative Details bleiben Beispiele.",
+    "lead": "Die Disziplinenliste folgt dem Brief der Einheit; operative Details bleiben ersetzbare Beispiele.",
     "mountaineering": {
       "title": "Bergsteigen",
-      "body": "Gebirgsbewegung mit alpinen Fertigkeiten, Navigation und Risikomanagement — Beispielintro."
+      "body": "Beispielintro für Bergsteigen — ersetzbar."
     },
     "ice": {
       "title": "Eisklettern",
-      "body": "Ausbildung an Wasserfalleis und pädagogischen Eislinien — ersetzbarer Beispieltext."
+      "body": "Beispielintro für Eisklettern — ersetzbar."
     },
     "drytool": {
       "title": "Drytooling",
-      "body": "Werkzeugpraxis am trockenen Fels als Brücke zu Mixed und Winter — Beispielintro."
+      "body": "Beispielintro für Drytooling — ersetzbar."
     },
     "big": {
-      "title": "Bigwall / große Mehrseillängen",
-      "body": "Planung und Durchführung langer alpiner Mehrseillängen und Bigwall-Ziele — technische Details noch Beispiel."
+      "title": "große / lange Touren",
+      "body": "Beispielintro für große / lange Touren — ersetzbar."
     },
     "mixed": {
       "title": "Mixedklettern",
-      "body": "Fels, Eis und Werkzeuge im Mixed-Gelände — struktureller Beispieltext."
+      "body": "Beispielintro für Mixedklettern — ersetzbar."
     }
   },
   "courses": {
-    "title": "Alpine Kurse",
-    "description": "Beispielkurse des Alpin-Fachbereichs (ersetzbar).",
+    "title": "Kurse",
+    "description": "Beispielkurse der Alpin-Einheit (ersetzbar).",
     "heading": "Kurse und Ausbildungsprogramme",
     "lead": "Die Liste unten ist Beispielinhalt; Niveau, Daten, Preis und Kapazität sind nicht endgültig."
   },
   "programs": {
     "title": "Tourenprogramme und Events",
-    "description": "Beispielhafte alpine Programme und Events (ersetzbar).",
+    "description": "Beispielhafte Programme und Events der Alpin-Einheit (ersetzbar).",
     "heading": "Programme und Events",
-    "lead": "Touren und Events des Alpin-Fachbereichs; operative Details bleiben bis zur Bestätigung Beispiele.",
+    "lead": "Touren und Events der Alpin-Einheit; operative Details bleiben bis zur Bestätigung Beispiele.",
     "howToJoin": "So nehmen Sie an einem Programm teil",
-    "howToJoinBody": "Die Teilnahme an Schulprogrammen steht auf der Mutterseite; hier bleibt nur ein Beispielkontakt des Alpin-Fachbereichs.",
+    "howToJoinBody": "Die Teilnahme an Schulprogrammen steht auf der Mutterseite; hier bleibt nur ein Beispielkontakt der Alpin-Einheit.",
     "events": "Beispiel-Events"
   },
   "reports": {
-    "title": "Tourenberichte",
-    "description": "Beispielstruktur für Tourenberichte und Erfahrungsarchiv.",
+    "title": "Tourberichte",
+    "description": "Beispielstruktur für Tourberichte und Erfahrungsarchiv.",
     "heading": "Berichte",
     "lead": "Berichte erscheinen nach Abschluss der Programme. Die Einträge unten zeigen nur die Struktur."
   },
   "news": {
-    "title": "News des Alpin-Fachbereichs",
-    "description": "Beispiel-News und Hinweise des Fachbereichs.",
+    "title": "News der Alpin-Einheit",
+    "description": "Beispiel-News und Hinweise für die Einheit.",
     "heading": "News",
-    "lead": "Bis echte News erscheinen, sind nur Layout und Beispiele sichtbar."
+    "lead": "Bis echte News veröffentlicht sind, erscheinen nur Layout und Beispiele."
   },
   "archive": {
     "title": "Erfahrungsarchiv und Routenlog",
-    "description": "Beispielansicht für archivierte Berichte, Routen und alpine Erfahrung.",
+    "description": "Beispielansicht für archivierte Berichte, Routen und Erfahrungsprotokoll.",
     "heading": "Archiv und Routenlog",
-    "lead": "Dieser Abschnitt zeigt das Muster für Erfahrungsarchiv, Beispielrouten und Links zu Berichten.",
-    "routesHeading": "Geloggte Routen (Beispiel)",
-    "routesLead": "Live-Routenlog startet nach Anbindung der Infrastruktur; Einträge unten sind nur UI-Struktur.",
-    "emptyHint": "Wenn ein bestätigter Bericht vorliegt, erscheint hier eine filterbare Liste nach Disziplin und Saison.",
+    "lead": "Diese Seite zeigt das Muster für ein Erfahrungsarchiv, Beispielrouten und Links zu Berichten.",
+    "routesHeading": "Protokollierte Routen (Beispiel)",
+    "routesLead": "Live-Routenlog aktiviert sich nach Anbindung der Infrastruktur; die Einträge unten sind nur UI-Struktur.",
+    "emptyHint": "Wenn ein bestätigter Bericht existiert, erscheint hier eine filterbare Liste nach Disziplin und Saison.",
     "submitCta": "Bericht einreichen (Beispiel / bereit zur Entwicklung)"
   },
   "account": {
     "title": "Beispielkonto",
-    "description": "Registrierung, Login und Berichtseinreichung als Beispiel / bereit zur Entwicklung.",
-    "heading": "Konto und Berichtseinreichung",
+    "description": "Registrierung, Login und Berichteinreichung als Beispiel / bereit zur Entwicklung.",
+    "heading": "Konto und Berichteinreichung",
     "lead": "Registrierung, Login und Einreichung sind nicht live. Diese Seite zeigt nur ein entwicklungsbereites Muster.",
     "login": "Beispiel-Login",
     "register": "Beispiel-Registrierung",
-    "submitReport": "Beispiel-Bericht senden",
-    "devNote": "Hier läuft keine echte Authentifizierung oder Speicherung."
+    "submitReport": "Beispiel-Einreichung",
+    "devNote": "Keine echte Authentifizierung oder Speicherung."
   },
   "contact": {
-    "title": "Kontakt Alpin-Fachbereich",
-    "description": "Beispielkontakt bis bestätigte Angaben vorliegen.",
+    "title": "Kontakt zur Alpin-Einheit",
+    "description": "Beispiel-Kontaktweg bis zur Bestätigung der Angaben.",
     "heading": "Kontakt",
-    "lead": "Der allgemeine Schulkontakt läuft über die Mutterseite. Das Formular unten ist ein lokales Beispiel des Alpin-Fachbereichs ohne Live-Versand.",
+    "lead": "Allgemeiner Schulkontakt steht auf der Mutterseite. Das Formular unten ist ein lokales Beispiel der Alpin-Einheit ohne Live-Versand.",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
     "submit": "Beispiel senden",
-    "success": "Lokal akzeptiert (echte Zustellung noch nicht aktiv).",
+    "success": "Lokal akzeptiert (echter Versand noch nicht aktiv).",
     "emailError": "Gültige E-Mail eingeben.",
     "required": "Dieses Feld ist erforderlich.",
     "placeholderEmail": "sample@example.com",
@@ -148,23 +148,23 @@
   "values": {
     "nature": {
       "title": "Natur schützen",
-      "example": "Jeder Beispiel-Aufruf für Alpin-Programme enthält einen Gebirgsverhaltensleitfaden und einen Abfallplan."
+      "example": "Jeder Beispiel-Programmaufruf enthält einen Bergverhaltensleitfaden und einen Abfallplan."
     },
     "travel": {
       "title": "Reise mit geringem Impact",
-      "example": "Programme prüfen Reise-, Lager- und Eis/Alpin-Ausrüstungsimpact und bevorzugen schonendere Optionen."
+      "example": "Programme prüfen Reise- und Camp-Impact und bevorzugen sparsamere Optionen."
     },
     "access": {
-      "title": "Zugänglichkeit und Inklusion",
-      "example": "Technische Voraussetzungen, Niveau und Ausrüstungslisten sind klar formuliert für informierte Entscheidungen."
+      "title": "Zugänglichkeit und Teilhabe",
+      "example": "Technische Voraussetzungen, Niveau und Ausrüstungslisten sind klar formuliert."
     },
     "solidarity": {
       "title": "Solidarität und Respekt",
-      "example": "Zusammenarbeit mit lokalen Routengemeinschaften und Respekt vor der Gastkultur stehen in der Ablauf-Checkliste."
+      "example": "Zusammenarbeit mit lokalen Routengemeinschaften und Respekt vor der Gastkultur stehen auf der Checkliste."
     },
     "fairness": {
-      "title": "Fairness und gemeinsame Verantwortung",
-      "example": "Beispielkapazität und Rollen werden offen genannt; gemeinsames Debrief nach der Tour ist Teil des Lernens."
+      "title": "Fairness und geteilte Verantwortung",
+      "example": "Beispiel-Kapazität und Rollen werden offen genannt; gemeinsames Debrief gehört zum Lernen."
     }
   },
   "footer": {
@@ -182,22 +182,22 @@
     "home": "Zur Startseite"
   },
   "cross": {
-    "valuesSummary": "Schulweite Werte — Naturschutz, reisen mit geringem Impact, Inklusion, Solidarität und gemeinsame Verantwortung — stehen mit praktischen Beispielen auf der Mutterseite.",
+    "valuesSummary": "Schulweite Werte — Naturpflege, Reise mit geringem Impact, Teilhabe, Solidarität und geteilte Verantwortung — stehen mit praktischen Beispielen auf der Mutterseite.",
     "valuesLink": "Werte und über die Schule",
     "aboutSchoolLink": "Über die Teheraner Bergsteigerschule",
-    "howToJoinSummary": "Wie man an Schulprogrammen teilnimmt, steht auf der Mutterseite; hier nur Beispielprogramme des Alpin-Fachbereichs.",
+    "howToJoinSummary": "Teilnahme an Schulprogrammen steht auf der Mutterseite; diese Seite listet nur Beispielprogramme der Alpin-Einheit.",
     "howToJoinLink": "Tourenprogramme auf der Mutterseite",
-    "coursesSchoolSummary": "Allgemeine Schulkurse stehen auf der Mutterseite; die Einträge unten sind Beispiele des Alpin-Fachbereichs.",
+    "coursesSchoolSummary": "Allgemeine Schulkurse stehen auf der Mutterseite; die Einträge unten sind Beispiele der Alpin-Einheit.",
     "coursesSchoolLink": "Schulkurse",
-    "librarySummary": "Die Skriptenbibliothek liegt auf der Mutterseite.",
-    "libraryLink": "Skriptenbibliothek",
-    "contactSummary": "Der allgemeine Schulkontakt läuft über die Mutterseite. Das Formular unten ist ein Beispielkontakt des Alpin-Fachbereichs ohne Live-Dienst.",
+    "librarySummary": "Die Handout-Bibliothek liegt auf der Mutterseite.",
+    "libraryLink": "Handout-Bibliothek",
+    "contactSummary": "Allgemeiner Schulkontakt steht auf der Mutterseite. Das Formular unten ist ein Beispielkontakt der Alpin-Einheit ohne Live-Service.",
     "contactMotherLink": "Schule kontaktieren",
-    "siblingsHeading": "Verwandte Fachbereiche",
-    "siblingSport": "Für Fels-, Hallen- und Sportklettern siehe den Fachbereich Sportklettern.",
-    "siblingSportLink": "Fachbereich Sportklettern",
-    "siblingSki": "Für Skitouren und Skibergsteigen siehe den Fachbereich Skibergsteigen.",
-    "siblingSkiLink": "Fachbereich Skibergsteigen",
+    "siblingsHeading": "Verwandte Einheiten",
+    "siblingSport": "Für Felsklettern, Hallenklettern und Sportrouten siehe die Sportkletter-Einheit.",
+    "siblingSportLink": "Sportkletter-Einheit",
+    "siblingSki": "Für Bergsteigen mit Ski und Skifahren siehe die Skibergsteigen-Einheit.",
+    "siblingSkiLink": "Skibergsteigen-Einheit",
     "motherProgramsLink": "Tourenprogramme der Schule",
     "motherReportsLink": "Tourberichte der Schule"
   }
