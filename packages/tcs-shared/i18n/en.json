@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "siteName": "Alpine unit — Tehran Climbing School",
+    "siteTagline": "Mountaineering, ice, dry-tooling, and the experience archive",
+    "shortName": "Alpine unit",
+    "motherName": "Tehran Climbing School",
+    "motherUrl": "https://climbingschool.ir"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About the unit",
+    "disciplines": "Disciplines",
+    "courses": "Courses",
+    "programs": "Programs & events",
+    "reports": "Reports",
+    "news": "News",
+    "archive": "Archive & route log",
+    "contact": "Contact",
+    "account": "Sample account",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "language": "Language",
+    "mother": "Mother site"
+  },
+  "sample": {
+    "badge": "Sample data",
+    "notice": "This section uses clearly marked, replaceable sample content and is not final until confirmed.",
+    "devBadge": "Ready for development"
+  },
+  "states": {
+    "loading": "Loading…",
+    "empty": "Nothing to show yet.",
+    "error": "Something went wrong while loading.",
+    "retry": "Try again",
+    "noResults": "No results match this search."
+  },
+  "home": {
+    "title": "Alpine unit",
+    "description": "Alpine unit of Tehran Climbing School: mountaineering, ice climbing, dry-tooling, big and mixed climbs, with reports and route logging.",
+    "heroTitle": "Alpine unit",
+    "heroLead": "Alpine training and climb programs, route logging and ascent reports, and an experience archive—aligned with Tehran Climbing School.",
+    "ctaDisciplines": "Disciplines",
+    "ctaArchive": "Archive & route log",
+    "ctaPrograms": "Climb programs",
+    "disciplinesHeading": "Disciplines in this unit",
+    "disciplinesLead": "Mountaineering, ice climbing, dry-tooling, big climbs, and mixed climbs.",
+    "archiveHeading": "Reports, route logging, and experience archive",
+    "archiveLead": "The design reserves clear space for ascent reports, route logs, and browsing past experience. Live report submission remains a sample / ready-for-development feature.",
+    "valuesHeading": "Values we practice",
+    "valuesLead": "We show values through practical examples in alpine programs—not slogans alone."
+  },
+  "about": {
+    "title": "About the Alpine unit",
+    "description": "How the Alpine unit sits inside Tehran Climbing School.",
+    "heading": "About the Alpine unit",
+    "lead": "This unit focuses on alpine mountaineering, ice, dry-tooling, and big/mixed climbs, and links back to the mother site.",
+    "body1": "Beyond courses, the unit plans climb programs and related events, and keeps a structure ready for report archives and route logging.",
+    "body2": "Until real details are confirmed, courses, dates, prices, and contacts stay marked as sample content."
+  },
+  "disciplines": {
+    "title": "Alpine unit disciplines",
+    "description": "Mountaineering, ice climbing, dry-tooling, big climbs, and mixed climbs.",
+    "heading": "Disciplines",
+    "lead": "Each discipline keeps its own training and program focus; operational details remain sample.",
+    "mountaineering": {
+      "title": "Mountaineering",
+      "body": "Mountain travel with alpine skills, navigation, and risk management — sample unit intro."
+    },
+    "ice": {
+      "title": "Ice climbing",
+      "body": "Training on waterfall ice and educational ice lines — sample, replaceable copy."
+    },
+    "drytool": {
+      "title": "Dry-tooling",
+      "body": "Tool practice on dry rock as a bridge to mixed and winter lines — sample intro."
+    },
+    "big": {
+      "title": "Big climbs",
+      "body": "Planning and running long multi-pitch alpine objectives — technical details still sample."
+    },
+    "mixed": {
+      "title": "Mixed climbs",
+      "body": "Combining rock, ice, and tools on mixed terrain — sample page structure copy."
+    }
+  },
+  "courses": {
+    "title": "Alpine courses",
+    "description": "Sample courses for the Alpine unit (replaceable).",
+    "heading": "Courses and educational programs",
+    "lead": "The list below is sample content; level, dates, price, and capacity are not final."
+  },
+  "programs": {
+    "title": "Climb programs and events",
+    "description": "Sample alpine programs and events (replaceable).",
+    "heading": "Programs and events",
+    "lead": "Climbs and events for the Alpine unit; operational details remain sample until confirmed.",
+    "howToJoin": "How to join a program",
+    "howToJoinBody": "When a real call is published, requirements, technical level, and capacity will appear here. For now only a sample contact path is shown.",
+    "events": "Sample events"
+  },
+  "reports": {
+    "title": "Climb reports",
+    "description": "Sample structure for ascent reports and the experience archive.",
+    "heading": "Reports",
+    "lead": "Reports publish after programs finish. Items below illustrate structure only and will be replaced with confirmed content."
+  },
+  "news": {
+    "title": "Alpine unit news",
+    "description": "Sample news and notices for the unit.",
+    "heading": "News",
+    "lead": "Until real news is published, only layout and sample items appear."
+  },
+  "archive": {
+    "title": "Experience archive and route log",
+    "description": "Sample view for archived reports, routes, and alpine experience.",
+    "heading": "Archive and route logging",
+    "lead": "This section shows the pattern for an experience archive, sample route entries, and links to reports.",
+    "routesHeading": "Logged routes (sample)",
+    "routesLead": "Live route logging activates once infrastructure is connected; items below are UI structure only.",
+    "emptyHint": "When a confirmed report exists, a filterable list by discipline and season will appear here.",
+    "submitCta": "Submit a report (sample / ready for development)"
+  },
+  "account": {
+    "title": "Sample account",
+    "description": "Registration, login, and report submission as sample / ready-for-development features.",
+    "heading": "Account and report submission",
+    "lead": "Registration, login, and report submission are not live. This page only shows a ready-for-development pattern.",
+    "login": "Sample login",
+    "register": "Sample register",
+    "submitReport": "Sample report submit",
+    "devNote": "No real authentication or storage runs here."
+  },
+  "contact": {
+    "title": "Contact the Alpine unit",
+    "description": "Sample contact path until confirmed details are provided.",
+    "heading": "Contact",
+    "lead": "The form validates in the browser only and is not connected to a live service.",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "submit": "Submit sample",
+    "success": "Accepted locally (real delivery is not enabled yet).",
+    "emailError": "Enter a valid email.",
+    "required": "This field is required.",
+    "placeholderEmail": "sample@example.com",
+    "placeholderContact": "Real address and phone will appear here after confirmation."
+  },
+  "values": {
+    "nature": {
+      "title": "Protecting nature",
+      "example": "Each sample alpine program call includes a mountain conduct guide and waste plan."
+    },
+    "travel": {
+      "title": "Low-impact travel",
+      "example": "Programs review travel, camp, and alpine/ice gear impact and favor lower-impact options."
+    },
+    "access": {
+      "title": "Accessibility and inclusion",
+      "example": "Technical prerequisites, level, and gear lists are written clearly so diverse participants can decide."
+    },
+    "solidarity": {
+      "title": "Solidarity and respect",
+      "example": "Working with local route communities and respecting host culture is part of the run checklist."
+    },
+    "fairness": {
+      "title": "Fairness and shared responsibility",
+      "example": "Sample capacity and roles are stated openly; shared debrief after a program is part of learning."
+    }
+  },
+  "footer": {
+    "rights": "Alpine unit · Tehran Climbing School",
+    "photoCredit": "Tochal background photo: Safa Daneshvar (CC BY-SA 4.0)",
+    "suite": "School suite"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "heading": "404",
+    "lead": "This path does not exist or has moved.",
+    "home": "Back home"
+  }
+}
