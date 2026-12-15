@@ -24,7 +24,7 @@
   },
   "states": {
     "loading": "Wird geladen…",
-    "empty": "Noch nichts anzuzeigen.",
+    "empty": "",
     "error": "Laden fehlgeschlagen.",
     "retry": "Erneut versuchen",
     "noResults": "Keine Treffer für diese Suche."
@@ -75,61 +75,68 @@
   },
   "courses": {
     "title": "Kurse",
-    "description": "Kurse und Ausbildungsprogramme der Alpin-Einheit.",
+    "description": "Kurse und Ausbildungsprogramme der Alpin-Einheit der Teheraner Bergsteigerschule.",
     "heading": "Kurse und Ausbildungsprogramme",
-    "lead": "Die Kursliste dieser Einheit wird schrittweise ergänzt."
+    "lead": "Die Ausbildung dieser Einheit gilt Bergsteigen, Eisklettern, Drytooling, großen / langen Touren und Mixedklettern.",
+    "body": "Allgemeine Schulkurse stehen auf der Mutterseite. Diese Seite ordnet die Ausbildung der Alpin-Einheit ein und verlinkt Schulressourcen.",
+    "fieldsHeading": "Ausbildungsfelder dieser Einheit"
   },
   "programs": {
     "title": "Tourenprogramme und Events",
     "description": "Programme und Events der Alpin-Einheit.",
     "heading": "Programme und Events",
-    "lead": "Touren und Events der Alpin-Einheit.",
+    "lead": "Diese Einheit stellt Touren und Programme zu Bergsteigen, Eisklettern, Drytooling, großen / langen Touren und Mixedklettern vor.",
+    "body": "Bemerkenswerte in- und ausländische Schulprogramme und die Teilnahme stehen auf der Mutterseite. Die eigene Programmliste dieser Einheit wird mit bestätigten Einträgen gefüllt.",
     "howToJoin": "So nehmen Sie an einem Programm teil",
-    "howToJoinBody": "Die Teilnahme an Schulprogrammen steht auf der Mutterseite.",
+    "howToJoinBody": "Die Teilnahme an Schulprogrammen ist auf der Mutterseite erklärt.",
     "events": "Events"
   },
   "reports": {
     "title": "Tourberichte",
     "description": "Tourberichte und Erfahrungsarchiv der Alpin-Einheit.",
     "heading": "Berichte",
-    "lead": "Berichte erscheinen nach Abschluss der Programme."
+    "lead": "Nach den Programmen erscheinen Tourberichte hier und sind mit dem Erfahrungsarchiv verknüpft.",
+    "body": "Breitere Schulberichte stehen auf der Mutterseite. Routenlog und Erfahrungsarchiv dieser Site halten Raum für protokollierte Routen und vergangene Touren."
   },
   "news": {
     "title": "News der Alpin-Einheit",
     "description": "News und Hinweise der Alpin-Einheit.",
     "heading": "News",
-    "lead": "News und Hinweise dieser Einheit."
+    "lead": "News und Hinweise zur Tätigkeit der Alpin-Einheit und ihrem Bezug zu Schulprogrammen erscheinen hier.",
+    "body": "Allgemeine Schul-News finden Sie auf der Mutterseite."
   },
   "archive": {
     "title": "Erfahrungsarchiv und Routenlog",
-    "description": "Routenlog, Tourberichte und Erfahrungsarchiv.",
+    "description": "Routenlog, Tourberichte und Erfahrungsarchiv in der Alpin-Einheit.",
     "heading": "Archiv und Routenlog",
-    "lead": "Diese Seite dient dem Routenlog, der Routenliste und Links zu Tourberichten.",
+    "lead": "Die Alpin-Einheit ist um Routenlog, Tourberichte und Erfahrungsarchiv gestaltet.",
+    "body": "Diese Seite trägt das Konzept von Routenlog und Erfahrungsarchiv: Routen protokollieren, abgeschlossene Tourberichte veröffentlichen und Erfahrung in den Feldern dieser Einheit durchsuchen.",
     "routesHeading": "Protokollierte Routen",
-    "routesLead": "Protokollierte Routen erscheinen hier nach Anbindung der Infrastruktur.",
-    "emptyHint": "Wenn ein bestätigter Bericht existiert, erscheint hier eine filterbare Liste nach Disziplin und Saison.",
+    "routesLead": "Bestätigte protokollierte Routen erscheinen in dieser Liste.",
     "submitCta": "Bericht einreichen"
   },
   "account": {
     "title": "Konto",
-    "description": "Registrierung, Login und Berichteinreichung.",
+    "description": "Registrierung, Login und Berichteinreichung ins Erfahrungsarchiv.",
     "heading": "Konto und Berichteinreichung",
-    "lead": "Registrierung, Login und Einreichung sind noch nicht betriebsbereit.",
+    "lead": "Diese Seite dient Registrierung, Login und dem Einreichen von Tourberichten in Routenlog und Erfahrungsarchiv.",
     "login": "Login",
     "register": "Registrierung",
-    "submitReport": "Bericht einreichen",
-    "devNote": "Diese Funktionen sind noch nicht aktiviert."
+    "submitReport": "Bericht einreichen"
   },
   "contact": {
     "title": "Kontakt zur Alpin-Einheit",
     "description": "Kontakt zur Alpin-Einheit der Teheraner Bergsteigerschule.",
     "heading": "Kontakt",
-    "lead": "Allgemeiner Schulkontakt steht auf der Mutterseite. Das Formular unten betrifft diese Einheit.",
+    "lead": "Nutzen Sie das Formular unten für Nachrichten zur Alpin-Einheit. Allgemeiner Schulkontakt steht auch auf der Mutterseite.",
     "name": "Name",
     "email": "E-Mail",
     "message": "Nachricht",
     "submit": "Senden",
-    "success": "Nachricht erfasst.",
+    "sending": "Wird gesendet…",
+    "success": "Nachricht gesendet.",
+    "error": "Senden fehlgeschlagen.",
+    "retry": "Erneut versuchen",
     "emailError": "Gültige E-Mail eingeben.",
     "required": "Dieses Feld ist erforderlich.",
     "emailHint": "name@example.com"

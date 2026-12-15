@@ -24,7 +24,7 @@
   },
   "states": {
     "loading": "Loading…",
-    "empty": "Nothing to show yet.",
+    "empty": "",
     "error": "Something went wrong while loading.",
     "retry": "Try again",
     "noResults": "No results match this search."
@@ -75,61 +75,68 @@
   },
   "courses": {
     "title": "Courses",
-    "description": "Courses and educational programs of the Alpine unit.",
+    "description": "Courses and educational programs of the Alpine unit of Tehran Climbing School.",
     "heading": "Courses and educational programs",
-    "lead": "The course list for this unit will be completed over time."
+    "lead": "Training in this unit focuses on mountaineering, ice climbing, dry-tooling, big/long climbs and mixed climbs.",
+    "body": "General school courses are listed on the mother site. This page situates Alpine-unit training and links to school resources.",
+    "fieldsHeading": "Training fields in this unit"
   },
   "programs": {
     "title": "Climb programs and events",
-    "description": "Programs and events of the Alpine unit.",
+    "description": "Programs and events related to the Alpine unit.",
     "heading": "Programs and events",
-    "lead": "Climbs and events for the Alpine unit.",
+    "lead": "This unit presents climbs and programs related to mountaineering, ice climbing, dry-tooling, big/long climbs and mixed climbs.",
+    "body": "Notable domestic and international school programs and how to join them are on the mother site. This unit’s own program list is filled with confirmed entries.",
     "howToJoin": "How to join a program",
-    "howToJoinBody": "Joining school programs is documented on the mother site.",
+    "howToJoinBody": "How to join school programs is explained on the mother site.",
     "events": "Events"
   },
   "reports": {
     "title": "Climb reports",
     "description": "Climb reports and the experience archive of the Alpine unit.",
     "heading": "Reports",
-    "lead": "Reports publish after programs finish."
+    "lead": "After programs run, climb reports are published here and linked to the experience archive.",
+    "body": "Broader school reports live on the mother site. The route log and experience archive on this site hold space for logged routes and past climbs."
   },
   "news": {
     "title": "Alpine unit news",
     "description": "News and notices for the Alpine unit.",
     "heading": "News",
-    "lead": "News and notices for this unit."
+    "lead": "News and notices about Alpine-unit activity and its link to school programs appear here.",
+    "body": "Follow general school news and school-wide events on the mother site."
   },
   "archive": {
     "title": "Experience archive and route log",
-    "description": "Route log, climb reports, and experience archive.",
+    "description": "Route logging, climb reports, and experience archive in the Alpine unit.",
     "heading": "Archive and route logging",
-    "lead": "This page is for the route log, route list, and links to climb reports.",
+    "lead": "The Alpine unit is shaped around route logging, climb reports, and an experience archive.",
+    "body": "This page holds the route-log and experience-archive concept: logging routes, publishing completed climb reports, and browsing experience in this unit’s fields.",
     "routesHeading": "Logged routes",
-    "routesLead": "Logged routes will appear here once infrastructure is connected.",
-    "emptyHint": "When a confirmed report exists, a filterable list by discipline and season will appear here.",
+    "routesLead": "Confirmed logged routes appear in this list.",
     "submitCta": "Submit a report"
   },
   "account": {
     "title": "Account",
-    "description": "Registration, login, and report submission.",
+    "description": "Registration, login, and report submission to the experience archive.",
     "heading": "Account and report submission",
-    "lead": "Registration, login, and report submission are not operational yet.",
+    "lead": "This page is for registration, login, and submitting climb reports to the route log and experience archive.",
     "login": "Login",
     "register": "Register",
-    "submitReport": "Submit a report",
-    "devNote": "These features are not enabled yet."
+    "submitReport": "Submit a report"
   },
   "contact": {
     "title": "Contact the Alpine unit",
     "description": "Contact the Alpine unit of Tehran Climbing School.",
     "heading": "Contact",
-    "lead": "General school contact is on the mother site. The form below is for this unit.",
+    "lead": "Use the form below for messages about the Alpine unit. General school contact is also available on the mother site.",
     "name": "Name",
     "email": "Email",
     "message": "Message",
     "submit": "Send",
-    "success": "Message recorded.",
+    "sending": "Sending…",
+    "success": "Message sent.",
+    "error": "Sending failed.",
+    "retry": "Try again",
     "emailError": "Enter a valid email.",
     "required": "This field is required.",
     "emailHint": "name@example.com"

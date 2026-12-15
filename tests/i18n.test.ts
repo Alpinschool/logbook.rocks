@@ -156,4 +156,35 @@ describe("translation catalogs", () => {
       }
     }
   });
+
+  it("has no coming-soon / empty-state filler or form-status disclaimers", () => {
+    const banned = [
+      /به‌زودی/,
+      /برمی‌گردیم/,
+      /coming soon/i,
+      /Nothing to show yet/,
+      /موردی برای نمایش نیست/,
+      /Noch nichts anzuzeigen/,
+      /Rien à afficher pour l’instant/,
+      /لا يوجد ما يُعرض بعد/,
+      /فرم زیر اعتبارسنجی/,
+      /سرویس ارسال واقعی/,
+      /وصل نیست/,
+      /not connected to a (live|real) service/i,
+      /client-side validation/i,
+      /اعتبارسنجی سمت/,
+    ];
+    for (const locale of locales) {
+      const blob = JSON.stringify(getMessages(locale));
+      for (const pattern of banned) {
+        expect(blob, `${locale} hit ${pattern}`).not.toMatch(pattern);
+      }
+      const contact = getMessages(locale).contact;
+      expect(contact.sending.length).toBeGreaterThan(0);
+      expect(contact.error.length).toBeGreaterThan(0);
+      expect(contact.retry.length).toBeGreaterThan(0);
+      expect(contact.success.length).toBeGreaterThan(0);
+    }
+  });
 });
+

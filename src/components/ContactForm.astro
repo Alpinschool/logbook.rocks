@@ -4,8 +4,14 @@ interface Props {
   t: Messages;
 }
 const { t } = Astro.props;
+/** Public FormSubmit AJAX endpoint — documented in docs/contact-form.md */
+const formSubmitUrl = "https://formsubmit.co/ajax/me@kavehrs.com";
 ---
-<form class="contact-form" data-contact-form novalidate>
+<form class="contact-form" data-contact-form data-endpoint={formSubmitUrl} novalidate>
+  <label class="hp" aria-hidden="true">
+    <span>Company</span>
+    <input type="text" name="_honey" tabindex="-1" autocomplete="off" />
+  </label>
   <label>
     {t.contact.name}
     <input name="name" required autocomplete="name" />
@@ -21,36 +27,106 @@ const { t } = Astro.props;
     <textarea name="message" rows="5" required></textarea>
     <p class="form-error" data-error-for="message" hidden>{t.contact.required}</p>
   </label>
-  <button class="tcs-btn tcs-btn-primary" type="submit">{t.contact.submit}</button>
+  <div class="form-actions">
+    <button class="tcs-btn tcs-btn-primary" type="submit" data-submit>{t.contact.submit}</button>
+    <button class="tcs-btn tcs-btn-ghost" type="button" data-retry hidden>{t.contact.retry}</button>
+  </div>
+  <p class="form-status" data-sending hidden>{t.contact.sending}</p>
   <p class="form-success" data-success hidden>{t.contact.success}</p>
+  <p class="form-error" data-form-error hidden>{t.contact.error}</p>
 </form>
+
+<style>
+  .hp {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  .form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .form-status {
+    margin: 0;
+    color: var(--tcs-text-muted);
+    font-weight: 650;
+  }
+</style>
 
 <script>
   const form = document.querySelector("[data-contact-form]");
-  form?.addEventListener("submit", (event) => {
+  form?.addEventListener("submit", async (event) => {
     event.preventDefault();
     if (!(form instanceof HTMLFormElement)) return;
+
+    const endpoint = form.dataset.endpoint;
+    if (!endpoint) return;
+
     const data = new FormData(form);
     const name = String(data.get("name") || "").trim();
     const email = String(data.get("email") || "").trim();
     const message = String(data.get("message") || "").trim();
+    const honey = String(data.get("_honey") || "").trim();
     const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
-    const setError = (field, show) => {
+    const setFieldError = (field, show) => {
       const el = form.querySelector(`[data-error-for="${field}"]`);
       el?.toggleAttribute("hidden", !show);
     };
 
-    setError("name", !name);
-    setError("email", !emailOk);
-    setError("message", !message);
-
+    const sending = form.querySelector("[data-sending]");
     const success = form.querySelector("[data-success]");
-    if (!name || !emailOk || !message) {
-      success?.setAttribute("hidden", "");
-      return;
+    const formError = form.querySelector("[data-form-error]");
+    const submitBtn = form.querySelector("[data-submit]");
+    const retryBtn = form.querySelector("[data-retry]");
+
+    const setBusy = (busy) => {
+      if (submitBtn instanceof HTMLButtonElement) submitBtn.disabled = busy;
+      sending?.toggleAttribute("hidden", !busy);
+    };
+
+    const showOutcome = (kind) => {
+      success?.toggleAttribute("hidden", kind !== "ok");
+      formError?.toggleAttribute("hidden", kind !== "err");
+      retryBtn?.toggleAttribute("hidden", kind !== "err");
+    };
+
+    setFieldError("name", !name);
+    setFieldError("email", !emailOk);
+    setFieldError("message", !message);
+    showOutcome("");
+    if (!name || !emailOk || !message) return;
+    if (honey) return;
+
+    setBusy(true);
+    try {
+      const res = await fetch(endpoint, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          name,
+          email,
+          message,
+          _subject: "logbook.rocks contact",
+        }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      showOutcome("ok");
+      form.reset();
+    } catch {
+      showOutcome("err");
+    } finally {
+      setBusy(false);
     }
-    success?.removeAttribute("hidden");
-    form.reset();
+  });
+
+  form?.querySelector("[data-retry]")?.addEventListener("click", () => {
+    if (form instanceof HTMLFormElement) form.requestSubmit();
   });
 </script>

@@ -24,7 +24,7 @@
   },
   "states": {
     "loading": "Chargement…",
-    "empty": "Rien à afficher pour l’instant.",
+    "empty": "",
     "error": "Échec du chargement.",
     "retry": "Réessayer",
     "noResults": "Aucun résultat pour cette recherche."
@@ -75,61 +75,68 @@
   },
   "courses": {
     "title": "Cours",
-    "description": "Cours et programmes éducatifs de l’unité alpine.",
+    "description": "Cours et programmes éducatifs de l’unité alpine de l’École de montagne de Téhéran.",
     "heading": "Cours et programmes éducatifs",
-    "lead": "La liste des cours de cette unité sera complétée progressivement."
+    "lead": "La formation de cette unité porte sur l’alpinisme, la cascade de glace, le dry-tooling, les grandes voies et les escalades mixtes.",
+    "body": "Les cours généraux de l’école sont sur le site mère. Cette page situe la formation de l’unité alpine et renvoie aux ressources de l’école.",
+    "fieldsHeading": "Domaines de formation de cette unité"
   },
   "programs": {
     "title": "Programmes de course et événements",
-    "description": "Programmes et événements de l’unité alpine.",
+    "description": "Programmes et événements liés à l’unité alpine.",
     "heading": "Programmes et événements",
-    "lead": "Courses et événements pour l’unité alpine.",
+    "lead": "Cette unité présente des courses et programmes liés à l’alpinisme, la cascade de glace, le dry-tooling, les grandes voies et les escalades mixtes.",
+    "body": "Les programmes notables nationaux et internationaux de l’école et l’inscription figurent sur le site mère. La liste propre à cette unité se remplit avec des entrées confirmées.",
     "howToJoin": "Comment rejoindre un programme",
-    "howToJoinBody": "L’inscription aux programmes de l’école est sur le site mère.",
+    "howToJoinBody": "L’inscription aux programmes de l’école est expliquée sur le site mère.",
     "events": "Événements"
   },
   "reports": {
     "title": "Comptes rendus",
     "description": "Comptes rendus et archive d’expérience de l’unité alpine.",
     "heading": "Comptes rendus",
-    "lead": "Les comptes rendus sont publiés après les programmes."
+    "lead": "Après les programmes, les comptes rendus d’ascension sont publiés ici et liés à l’archive d’expérience.",
+    "body": "Les comptes rendus plus larges de l’école sont sur le site mère. Le carnet de voies et l’archive d’expérience de ce site gardent l’espace pour les voies enregistrées et les courses passées."
   },
   "news": {
     "title": "Actualités de l’unité alpine",
     "description": "Actualités et avis de l’unité alpine.",
     "heading": "Actualités",
-    "lead": "Actualités et avis de cette unité."
+    "lead": "Les actualités et avis sur l’activité de l’unité alpine et son lien avec les programmes de l’école apparaissent ici.",
+    "body": "Suivez les actualités générales de l’école sur le site mère."
   },
   "archive": {
     "title": "Archive d’expérience et carnet de voies",
-    "description": "Carnet de voies, comptes rendus et archive d’expérience.",
+    "description": "Carnet de voies, comptes rendus et archive d’expérience dans l’unité alpine.",
     "heading": "Archives et carnet de voies",
-    "lead": "Cette page sert au carnet de voies, à la liste des voies et aux liens vers les comptes rendus.",
+    "lead": "L’unité alpine est conçue autour du carnet de voies, des comptes rendus et de l’archive d’expérience.",
+    "body": "Cette page porte le concept de carnet de voies et d’archive : enregistrer les voies, publier les comptes rendus et parcourir l’expérience dans les domaines de cette unité.",
     "routesHeading": "Voies enregistrées",
-    "routesLead": "Les voies enregistrées apparaîtront ici une fois l’infrastructure connectée.",
-    "emptyHint": "Quand un compte rendu confirmé existe, une liste filtrable par discipline et saison apparaît ici.",
+    "routesLead": "Les voies enregistrées confirmées apparaissent dans cette liste.",
     "submitCta": "Soumettre un compte rendu"
   },
   "account": {
     "title": "Compte",
-    "description": "Inscription, connexion et soumission de comptes rendus.",
+    "description": "Inscription, connexion et soumission de comptes rendus vers l’archive.",
     "heading": "Compte et soumission",
-    "lead": "Inscription, connexion et soumission ne sont pas encore opérationnelles.",
+    "lead": "Cette page sert à l’inscription, à la connexion et à l’envoi de comptes rendus vers le carnet de voies et l’archive d’expérience.",
     "login": "Connexion",
     "register": "Inscription",
-    "submitReport": "Soumettre un compte rendu",
-    "devNote": "Ces fonctions ne sont pas encore activées."
+    "submitReport": "Soumettre un compte rendu"
   },
   "contact": {
     "title": "Contacter l’unité alpine",
     "description": "Contacter l’unité alpine de l’École de montagne de Téhéran.",
     "heading": "Contact",
-    "lead": "Le contact général de l’école est sur le site mère. Le formulaire ci-dessous concerne cette unité.",
+    "lead": "Utilisez le formulaire ci-dessous pour les messages concernant l’unité alpine. Le contact général de l’école est aussi sur le site mère.",
     "name": "Nom",
     "email": "E-mail",
     "message": "Message",
     "submit": "Envoyer",
-    "success": "Message enregistré.",
+    "sending": "Envoi…",
+    "success": "Message envoyé.",
+    "error": "Échec de l’envoi.",
+    "retry": "Réessayer",
     "emailError": "Saisissez un e-mail valide.",
     "required": "Ce champ est obligatoire.",
     "emailHint": "name@example.com"

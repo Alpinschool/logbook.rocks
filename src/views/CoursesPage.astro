@@ -1,26 +1,35 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { sampleCourses } from "../data/sample";
+import { disciplineKeys, sampleCourses } from "../data/sample";
 import { getMessages, type Locale } from "../lib/i18n";
 import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
 const motherCourses = suiteUrl("mother", locale, "courses");
+const motherLibrary = suiteUrl("mother", locale, "library");
 ---
 <BaseLayout locale={locale} route="courses" title={t.courses.title} description={t.courses.description}>
   <section class="page-hero">
     <div class="tcs-container">
       <h1>{t.courses.heading}</h1>
       <p class="tcs-lead">{t.courses.lead}</p>
+      <p>{t.courses.body}</p>
       <p class="tcs-lead">{t.cross.coursesSchoolSummary}</p>
-      <p>
-        <a class="tcs-btn tcs-btn-ghost" href={motherCourses}>{t.cross.coursesSchoolLink}</a>
-      </p>
+      <div class="hero-actions">
+        <a class="tcs-btn tcs-btn-primary" href={motherCourses}>{t.cross.coursesSchoolLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherLibrary}>{t.cross.libraryLink}</a>
+      </div>
+
+      <h2>{t.courses.fieldsHeading}</h2>
+      <ul class="plain-list">
+        {disciplineKeys.map((key) => (
+          <li>{t.disciplines[key].title}</li>
+        ))}
+      </ul>
+
       {
-        sampleCourses.length === 0 ? (
-          <div class="tcs-status">{t.states.empty}</div>
-        ) : (
+        sampleCourses.length > 0 && (
           <div class="tcs-grid-3">
             {sampleCourses.map((course) => (
               <article class="tcs-card">
@@ -33,3 +42,11 @@ const motherCourses = suiteUrl("mother", locale, "courses");
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .plain-list {
+    margin: 0 0 1.5rem;
+    padding-inline-start: 1.25rem;
+    color: var(--tcs-text-muted);
+  }
+</style>
