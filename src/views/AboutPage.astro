@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import { disciplineKeys } from "../data/sample";
 import { getMessages, type Locale } from "../lib/i18n";
 import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
@@ -7,6 +8,9 @@ const { locale } = Astro.props;
 const t = getMessages(locale);
 const motherAbout = suiteUrl("mother", locale, "about");
 const motherLibrary = suiteUrl("mother", locale, "library");
+const motherPrograms = suiteUrl("mother", locale, "programs");
+const sportHome = suiteUrl("sport", locale, "home");
+const skiHome = suiteUrl("ski", locale, "home");
 ---
 <BaseLayout locale={locale} route="about" title={t.about.title} description={t.about.description}>
   <section class="page-hero">
@@ -15,10 +19,29 @@ const motherLibrary = suiteUrl("mother", locale, "library");
       <p class="tcs-lead">{t.about.lead}</p>
       <p>{t.about.body1}</p>
       <p>{t.about.body2}</p>
+      <ul class="plain-list">
+        {disciplineKeys.map((key) => (
+          <li>{t.disciplines[key].title}</li>
+        ))}
+      </ul>
       <div class="hero-actions">
         <a class="tcs-btn tcs-btn-primary" href={motherAbout}>{t.cross.aboutSchoolLink}</a>
         <a class="tcs-btn tcs-btn-ghost" href={motherLibrary}>{t.cross.libraryLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherPrograms}>{t.cross.motherProgramsLink}</a>
       </div>
+      <h2>{t.cross.siblingsHeading}</h2>
+      <p class="tcs-lead">{t.cross.siblingSport}</p>
+      <p><a class="tcs-btn tcs-btn-ghost" href={sportHome}>{t.cross.siblingSportLink}</a></p>
+      <p class="tcs-lead">{t.cross.siblingSki}</p>
+      <p><a class="tcs-btn tcs-btn-ghost" href={skiHome}>{t.cross.siblingSkiLink}</a></p>
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .plain-list {
+    margin: 0 0 1.5rem;
+    padding-inline-start: 1.25rem;
+    color: var(--tcs-text-muted);
+  }
+</style>

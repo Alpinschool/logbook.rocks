@@ -2,19 +2,21 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { sampleNews } from "../data/sample";
 import { getMessages, type Locale } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const motherNews = suiteUrl("mother", locale, "news");
+const motherPrograms = suiteUrl("mother", locale, "programs");
 ---
 <BaseLayout locale={locale} route="news" title={t.news.title} description={t.news.description}>
   <section class="page-hero">
     <div class="tcs-container">
       <h1>{t.news.heading}</h1>
       <p class="tcs-lead">{t.news.lead}</p>
+      <p>{t.news.body}</p>
       {
-        sampleNews.length === 0 ? (
-          <div class="tcs-status">{t.states.empty}</div>
-        ) : (
+        sampleNews.length > 0 && (
           <div class="tcs-grid-3">
             {sampleNews.map((item) => (
               <article class="tcs-card">
@@ -24,6 +26,10 @@ const t = getMessages(locale);
           </div>
         )
       }
+      <div class="hero-actions" style="margin-top: 1.5rem;">
+        <a class="tcs-btn tcs-btn-primary" href={motherPrograms}>{t.cross.motherProgramsLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherNews}>{t.nav.news}</a>
+      </div>
     </div>
   </section>
 </BaseLayout>

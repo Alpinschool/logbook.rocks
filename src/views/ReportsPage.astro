@@ -7,16 +7,16 @@ interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
 const motherReports = suiteUrl("mother", locale, "reports");
+const motherPrograms = suiteUrl("mother", locale, "programs");
 ---
 <BaseLayout locale={locale} route="reports" title={t.reports.title} description={t.reports.description}>
   <section class="page-hero">
     <div class="tcs-container">
       <h1>{t.reports.heading}</h1>
       <p class="tcs-lead">{t.reports.lead}</p>
+      <p>{t.reports.body}</p>
       {
-        sampleReports.length === 0 ? (
-          <div class="tcs-status">{t.states.empty}</div>
-        ) : (
+        sampleReports.length > 0 && (
           <div class="tcs-grid-3">
             {sampleReports.map((report) => (
               <article class="tcs-card">
@@ -27,10 +27,11 @@ const motherReports = suiteUrl("mother", locale, "reports");
           </div>
         )
       }
-      <p class="tcs-lead" style="margin-top: 1.5rem;">
-        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "archive")}>{t.nav.archive}</a>
+      <div class="hero-actions" style="margin-top: 1.5rem;">
+        <a class="tcs-btn tcs-btn-primary" href={localePath(locale, "archive")}>{t.nav.archive}</a>
         <a class="tcs-btn tcs-btn-ghost" href={motherReports}>{t.cross.motherReportsLink}</a>
-      </p>
+        <a class="tcs-btn tcs-btn-ghost" href={motherPrograms}>{t.cross.motherProgramsLink}</a>
+      </div>
     </div>
   </section>
 </BaseLayout>

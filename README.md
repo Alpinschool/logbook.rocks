@@ -24,4 +24,4 @@ See [`docs/shared-kit.md`](docs/shared-kit.md) and [`docs/architecture.md`](docs
 
 ## Content note
 
-Course, program, report, route, and news lists stay empty until the owner supplies confirmed data. Registration, login, and report submission are present but not operational. No outside organizational affiliations are claimed in site copy.
+Course, program, report, route, and news *lists* stay empty (sections hidden) until the owner supplies confirmed data; pages still describe the unit fields, logbook/archive concept, and mother/sibling links. Contact form delivery: [`docs/contact-form.md`](docs/contact-form.md). No outside organizational affiliations are claimed in site copy.

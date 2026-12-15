@@ -22,8 +22,14 @@ Views in `src/views/*`; thin stubs under `src/pages/`.
 
 ## Pages
 
-Home, Disciplines, Courses, Programs & events, Reports, News, Archive & route log, About, Contact, Account (not operational yet), 404 + empty states.
+Home, Disciplines, Courses, Programs & events, Reports, News, Archive & route log, About, Contact, Account, 404.
+
+List sections that have no confirmed entries are hidden. Pages carry brief-grounded copy (unit fields, logbook/archive concept, mother and sibling links) instead of “coming soon” empty states.
 
 ## Content lists
 
-`src/data/sample.ts` — discipline keys only; course/program/report/route/news arrays stay empty until confirmed entries exist. No sample badges or disclaimer notices in the UI.
+`src/data/sample.ts` — discipline keys only; course/program/report/route/news arrays stay empty until confirmed entries exist.
+
+## Contact delivery
+
+See [`docs/contact-form.md`](contact-form.md) — FormSubmit AJAX to `me@kavehrs.com`.

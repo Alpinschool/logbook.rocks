@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { getMessages, type Locale } from "../lib/i18n";
+import { getMessages, localePath, type Locale } from "../lib/i18n";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
@@ -10,7 +10,9 @@ const t = getMessages(locale);
     <div class="tcs-container">
       <h1>{t.account.heading}</h1>
       <p class="tcs-lead">{t.account.lead}</p>
-      <p class="tcs-lead">{t.account.devNote}</p>
+      <p>
+        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "archive")}>{t.nav.archive}</a>
+      </p>
 
       <div class="tcs-grid-3">
         <article class="tcs-card account-panel">

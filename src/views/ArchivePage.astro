@@ -1,50 +1,61 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { sampleReports, sampleRoutes } from "../data/sample";
+import { disciplineKeys, sampleReports, sampleRoutes } from "../data/sample";
 import { getMessages, localePath, type Locale } from "../lib/i18n";
+import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
+const motherReports = suiteUrl("mother", locale, "reports");
+const motherLibrary = suiteUrl("mother", locale, "library");
 ---
 <BaseLayout locale={locale} route="archive" title={t.archive.title} description={t.archive.description}>
   <section class="page-hero">
     <div class="tcs-container">
       <h1>{t.archive.heading}</h1>
       <p class="tcs-lead">{t.archive.lead}</p>
+      <p>{t.archive.body}</p>
+      <ul class="plain-list">
+        {disciplineKeys.map((key) => (
+          <li>{t.disciplines[key].title}</li>
+        ))}
+      </ul>
+      <div class="hero-actions">
+        <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "reports")}>{t.nav.reports}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherReports}>{t.cross.motherReportsLink}</a>
+        <a class="tcs-btn tcs-btn-ghost" href={motherLibrary}>{t.cross.libraryLink}</a>
+      </div>
 
-      <h2>{t.nav.reports}</h2>
       {
-        sampleReports.length === 0 ? (
-          <div class="tcs-status">
-            <p>{t.states.empty}</p>
-            <p>{t.archive.emptyHint}</p>
-          </div>
-        ) : (
-          <div class="tcs-grid-3">
-            {sampleReports.map((report) => (
-              <article class="tcs-card">
-                <h3>{report.titles[locale]}</h3>
-                <p class="tcs-lead">{report.summaries[locale]}</p>
-              </article>
-            ))}
-          </div>
+        sampleReports.length > 0 && (
+          <>
+            <h2>{t.nav.reports}</h2>
+            <div class="tcs-grid-3">
+              {sampleReports.map((report) => (
+                <article class="tcs-card">
+                  <h3>{report.titles[locale]}</h3>
+                  <p class="tcs-lead">{report.summaries[locale]}</p>
+                </article>
+              ))}
+            </div>
+          </>
         )
       }
 
-      <h2>{t.archive.routesHeading}</h2>
-      <p class="tcs-lead">{t.archive.routesLead}</p>
       {
-        sampleRoutes.length === 0 ? (
-          <div class="tcs-status">{t.states.empty}</div>
-        ) : (
-          <div class="tcs-grid-3">
-            {sampleRoutes.map((route) => (
-              <article class="tcs-card">
-                <h3>{route.titles[locale]}</h3>
-                <p class="tcs-lead">{route.meta[locale]}</p>
-              </article>
-            ))}
-          </div>
+        sampleRoutes.length > 0 && (
+          <>
+            <h2>{t.archive.routesHeading}</h2>
+            <p class="tcs-lead">{t.archive.routesLead}</p>
+            <div class="tcs-grid-3">
+              {sampleRoutes.map((route) => (
+                <article class="tcs-card">
+                  <h3>{route.titles[locale]}</h3>
+                  <p class="tcs-lead">{route.meta[locale]}</p>
+                </article>
+              ))}
+            </div>
+          </>
         )
       }
 
@@ -54,3 +65,11 @@ const t = getMessages(locale);
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .plain-list {
+    margin: 0 0 1.5rem;
+    padding-inline-start: 1.25rem;
+    color: var(--tcs-text-muted);
+  }
+</style>
