@@ -118,6 +118,11 @@ html[lang="ar"] .page-hero h1 {
   max-width: 42rem;
 }
 
+.article-byline {
+  margin: 0 0 var(--tcs-space-5);
+  color: var(--tcs-text-muted);
+}
+
 .article-body h2 {
   margin: var(--tcs-space-6) 0 var(--tcs-space-2);
   font-family: var(--tcs-font-latin-display);

@@ -28,7 +28,7 @@ List sections that have no confirmed entries are hidden. Pages carry brief-groun
 
 ## Articles
 
-`src/content/articles/<slug>/<locale>.md` with `title` and `description` frontmatter, one file per locale. Each article is published at `/courses/<slug>/` (plus locale prefix) and listed on the Courses page. Language switching and `hreflang` keep the same slug.
+`src/content/articles/<slug>/<locale>.md` with `title`, `description`, `author` and `authorUrl` frontmatter, one file per locale. Each article is published at `/courses/<slug>/` (plus locale prefix) and listed on the Courses page. Language switching and `hreflang` keep the same slug.
 
 ## Content lists
 

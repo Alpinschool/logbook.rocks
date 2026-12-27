@@ -18,6 +18,11 @@ const motherLibrary = suiteUrl("mother", locale, "library");
   <article class="page-hero">
     <div class="tcs-container article-body">
       <h1>{entry.data.title}</h1>
+      <p class="article-byline">
+        {t.courses.byline}
+        {" "}
+        <a href={entry.data.authorUrl} rel="author noopener noreferrer">{entry.data.author}</a>
+      </p>
       <Content />
       <div class="hero-actions">
         <a class="tcs-btn tcs-btn-ghost" href={localePath(locale, "courses")}>{t.nav.courses}</a>
