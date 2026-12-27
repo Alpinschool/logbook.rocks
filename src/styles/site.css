@@ -66,7 +66,9 @@
 
 html[lang="fa"] .hero h1,
 html[lang="ar"] .hero h1 {
-  font-family: var(--tcs-font-fa);
+  font-family: var(--tcs-font-fa-display);
+  font-weight: 400;
+  line-height: 1.25;
   max-width: 16ch;
   letter-spacing: 0;
 }
@@ -99,7 +101,9 @@ html[lang="ar"] .hero h1 {
 
 html[lang="fa"] .page-hero h1,
 html[lang="ar"] .page-hero h1 {
-  font-family: var(--tcs-font-fa);
+  font-family: var(--tcs-font-fa-display);
+  font-weight: 400;
+  line-height: 1.35;
 }
 
 .value-list,
