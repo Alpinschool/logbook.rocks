@@ -1,8 +1,17 @@
 @import "./tokens.css";
 
 @font-face {
-  font-family: "Estedad";
-  src: url("/fonts/estedad/Estedad-Variable.woff2") format("woff2");
+  font-family: "Lalezar";
+  src: url("/fonts/lalezar/Lalezar-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 114%;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  src: url("/fonts/vazirmatn/Vazirmatn-Variable.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -34,6 +43,21 @@ body {
 html[lang="fa"] body,
 html[lang="ar"] body {
   font-family: var(--tcs-font-fa);
+  line-height: 1.85;
+}
+
+/* Lalezar ships one heavy weight; anything above 400 gets a synthetic bold. */
+html[lang="fa"] :is(h1, h2, h3, h4),
+html[lang="ar"] :is(h1, h2, h3, h4) {
+  font-family: var(--tcs-font-fa-display);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* Tracking pulls apart the joins between connected Persian/Arabic letters. */
+html[lang="fa"] .tcs-eyebrow,
+html[lang="ar"] .tcs-eyebrow {
+  letter-spacing: 0;
 }
 
 img {
@@ -170,7 +194,9 @@ html[lang="fa"] .tcs-section h2,
 html[lang="ar"] .tcs-section h2,
 html[lang="fa"] .tcs-display,
 html[lang="ar"] .tcs-display {
-  font-family: var(--tcs-font-fa);
+  font-family: var(--tcs-font-fa-display);
+  font-weight: 400;
+  line-height: 1.4;
 }
 
 .tcs-lead {
