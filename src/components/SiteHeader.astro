@@ -11,8 +11,9 @@ import { suiteUrl } from "../lib/sites";
 interface Props {
   locale: Locale;
   route: RouteKey;
+  slug?: string;
 }
-const { locale, route } = Astro.props;
+const { locale, route, slug } = Astro.props;
 const t = getMessages(locale);
 const motherHome = suiteUrl("mother", locale, "home");
 const links: { key: RouteKey; label: string }[] = [
@@ -49,7 +50,7 @@ const links: { key: RouteKey; label: string }[] = [
             <li>
               <a
                 href={localePath(locale, item.key)}
-                aria-current={route === item.key ? "page" : undefined}
+                aria-current={route === item.key ? (slug ? "true" : "page") : undefined}
               >
                 {item.label}
               </a>
@@ -60,7 +61,7 @@ const links: { key: RouteKey; label: string }[] = [
           <a href={motherHome}>{t.nav.mother}</a>
         </li>
       </ul>
-      <LanguageSwitcher locale={locale} route={route} label={t.nav.language} />
+      <LanguageSwitcher locale={locale} route={route} slug={slug} label={t.nav.language} />
     </nav>
   </div>
 </header>
@@ -174,7 +175,7 @@ const links: { key: RouteKey; label: string }[] = [
       flex-direction: column;
     }
   }
-  .nav a[aria-current="page"],
+  .nav a[aria-current],
   .nav a:hover {
     color: var(--tcs-ink);
   }

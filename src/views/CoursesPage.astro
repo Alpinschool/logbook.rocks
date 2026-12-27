@@ -1,13 +1,15 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { disciplineKeys, sampleCourses } from "../data/sample";
-import { getMessages, type Locale } from "../lib/i18n";
+import { getArticles } from "../lib/articles";
+import { getMessages, localePath, type Locale } from "../lib/i18n";
 import { suiteUrl } from "../lib/sites";
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const t = getMessages(locale);
 const motherCourses = suiteUrl("mother", locale, "courses");
 const motherLibrary = suiteUrl("mother", locale, "library");
+const articles = await getArticles(locale);
 ---
 <BaseLayout locale={locale} route="courses" title={t.courses.title} description={t.courses.description}>
   <section class="page-hero">
@@ -37,6 +39,24 @@ const motherLibrary = suiteUrl("mother", locale, "library");
               </article>
             ))}
           </div>
+        )
+      }
+
+      {
+        articles.length > 0 && (
+          <>
+            <h2>{t.courses.articlesHeading}</h2>
+            <div class="tcs-grid-3">
+              {articles.map(({ slug, entry }) => (
+                <article class="tcs-card">
+                  <h3>
+                    <a href={localePath(locale, "courses", slug)}>{entry.data.title}</a>
+                  </h3>
+                  <p>{entry.data.description}</p>
+                </article>
+              ))}
+            </div>
+          </>
         )
       }
     </div>

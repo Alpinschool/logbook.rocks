@@ -10,9 +10,10 @@ import {
 interface Props {
   locale: Locale;
   route: RouteKey;
+  slug?: string;
   label: string;
 }
-const { locale, route, label } = Astro.props;
+const { locale, route, slug, label } = Astro.props;
 ---
 <div class="lang">
   <span class="lang-label" id="lang-label">{label}</span>
@@ -21,7 +22,7 @@ const { locale, route, label } = Astro.props;
       locales.map((code) => (
         <li>
           <a
-            href={switchLocalePath(code, route)}
+            href={switchLocalePath(code, route, slug)}
             hreflang={localeMeta[code].htmlLang}
             lang={localeMeta[code].htmlLang}
             aria-current={code === locale ? "page" : undefined}
