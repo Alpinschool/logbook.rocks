@@ -1,7 +1,7 @@
 ---
 title: "Why take a basic training course in mountain walking?"
 description: "“Mountaineering begins with mountain walking.” This sentence appears in the opening pages of the lesson plan for the basic training course in mountain walking."
-author: "Kaveh Rezaei"
+author: "Kaveh Rezaei Shiraz"
 authorUrl: "https://www.kavehrs.com"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Warum einen Grundkurs Bergwandern besuchen?"
 description: "„Bergsteigen beginnt mit Bergwandern.“ Dieser Satz steht auf den ersten Seiten des Lehrplans für den Grundkurs Bergwandern."
-author: "Kaveh Rezaei"
+author: "Kaveh Rezaei Shiraz"
 authorUrl: "https://www.kavehrs.com"
 ---
 

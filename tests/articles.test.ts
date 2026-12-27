@@ -28,11 +28,11 @@ describe("articles", () => {
 
   it("credits the author, linked, in every locale", () => {
     const names = {
-      fa: "کاوه رضائی",
-      en: "Kaveh Rezaei",
-      ar: "كاوه رضائي",
-      fr: "Kaveh Rezaei",
-      de: "Kaveh Rezaei",
+      fa: "کاوه رضائی\u200cشیراز",
+      en: "Kaveh Rezaei Shiraz",
+      ar: "كاوه رضائي شيراز",
+      fr: "Kaveh Rezaei Shiraz",
+      de: "Kaveh Rezaei Shiraz",
     };
     for (const locale of locales) {
       const text = read("why-mountain-walking-course", locale);
