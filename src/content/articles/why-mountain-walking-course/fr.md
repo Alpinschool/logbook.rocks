@@ -1,6 +1,8 @@
 ---
 title: "Pourquoi suivre un stage d’initiation à la randonnée en montagne ?"
 description: "« L’alpinisme commence par la randonnée en montagne. » Cette phrase figure dans les premières pages du plan de cours du stage d’initiation à la randonnée en montagne."
+author: "Kaveh Rezaei"
+authorUrl: "https://www.kavehrs.com"
 ---
 
 « L’alpinisme commence par la randonnée en montagne. » Cette phrase figure dans les premières pages du plan de cours du stage d’initiation à la randonnée en montagne. Le but du stage est de faire découvrir les techniques et les compétences de base de la randonnée en montagne : trois jours de formation en montagne, dont 6 heures de théorie et 18 heures de pratique, qui se terminent par l’ascension d’un sommet et un examen.

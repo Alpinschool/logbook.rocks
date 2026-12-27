@@ -26,6 +26,21 @@ describe("articles", () => {
     }
   });
 
+  it("credits the author, linked, in every locale", () => {
+    const names = {
+      fa: "کاوه رضائی",
+      en: "Kaveh Rezaei",
+      ar: "كاوه رضائي",
+      fr: "Kaveh Rezaei",
+      de: "Kaveh Rezaei",
+    };
+    for (const locale of locales) {
+      const text = read("why-mountain-walking-course", locale);
+      expect(text).toContain(`author: "${names[locale]}"`);
+      expect(text).toContain('authorUrl: "https://www.kavehrs.com"');
+    }
+  });
+
   it.each(slugs)("%s names no outside organization", (slug) => {
     for (const locale of locales) {
       const text = read(slug, locale).replace(/\]\([^)]+\)/g, "]");

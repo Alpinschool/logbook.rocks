@@ -1,6 +1,8 @@
 ---
 title: "Warum einen Grundkurs Bergwandern besuchen?"
 description: "„Bergsteigen beginnt mit Bergwandern.“ Dieser Satz steht auf den ersten Seiten des Lehrplans für den Grundkurs Bergwandern."
+author: "Kaveh Rezaei"
+authorUrl: "https://www.kavehrs.com"
 ---
 
 „Bergsteigen beginnt mit Bergwandern.“ Dieser Satz steht auf den ersten Seiten des Lehrplans für den Grundkurs Bergwandern. Ziel des Kurses ist es, die Techniken und grundlegenden Fertigkeiten des Bergwanderns kennenzulernen: drei Tage Ausbildung in den Bergen mit 6 Stunden Theorie und 18 Stunden Praxis, die mit der Besteigung eines Gipfels und einer Prüfung enden.
