@@ -26,6 +26,10 @@ Home, Disciplines, Courses, Programs & events, Reports, News, Archive & route lo
 
 List sections that have no confirmed entries are hidden. Pages carry brief-grounded copy (unit fields, logbook/archive concept, mother and sibling links) instead of “coming soon” empty states.
 
+## Articles
+
+`src/content/articles/<slug>/<locale>.md` with `title` and `description` frontmatter, one file per locale. Each article is published at `/courses/<slug>/` (plus locale prefix) and listed on the Courses page. Language switching and `hreflang` keep the same slug.
+
 ## Content lists
 
 `src/data/sample.ts` — discipline keys only; course/program/report/route/news arrays stay empty until confirmed entries exist.

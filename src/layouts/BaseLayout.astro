@@ -16,13 +16,14 @@ import "../styles/site.css";
 interface Props {
   locale: Locale;
   route: RouteKey;
+  slug?: string;
   title: string;
   description: string;
 }
-const { locale, route, title, description } = Astro.props;
+const { locale, route, slug, title, description } = Astro.props;
 const t = getMessages(locale);
 const meta = localeMeta[locale];
-const canonical = new URL(localePath(locale, route), Astro.site).toString();
+const canonical = new URL(localePath(locale, route, slug), Astro.site).toString();
 const pageTitle =
   title === t.meta.siteName || title === t.meta.shortName
     ? title
@@ -41,14 +42,14 @@ const pageTitle =
         <link
           rel="alternate"
           hreflang={localeMeta[code].htmlLang}
-          href={new URL(localePath(code, route), Astro.site).toString()}
+          href={new URL(localePath(code, route, slug), Astro.site).toString()}
         />
       ))
     }
     <link
       rel="alternate"
       hreflang="x-default"
-      href={new URL(localePath(defaultLocale, route), Astro.site).toString()}
+      href={new URL(localePath(defaultLocale, route, slug), Astro.site).toString()}
     />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={t.meta.siteName} />
@@ -91,7 +92,7 @@ const pageTitle =
     }
   </head>
   <body>
-    <SiteHeader locale={locale} route={route} />
+    <SiteHeader locale={locale} route={route} slug={slug} />
     <main id="main">
       <slot />
     </main>

@@ -44,16 +44,25 @@ export const routePaths: Record<RouteKey, string> = {
   account: "account",
 };
 
-export function localePath(locale: Locale, route: RouteKey = "home"): string {
-  const segment = routePaths[route];
+/** `slug` addresses a page below the route, e.g. an article under `courses`. */
+export function localePath(
+  locale: Locale,
+  route: RouteKey = "home",
+  slug?: string,
+): string {
+  const segment = [routePaths[route], slug].filter(Boolean).join("/");
   if (locale === defaultLocale) {
     return segment ? `/${segment}/` : "/";
   }
   return segment ? `/${locale}/${segment}/` : `/${locale}/`;
 }
 
-export function switchLocalePath(target: Locale, route: RouteKey): string {
-  return localePath(target, route);
+export function switchLocalePath(
+  target: Locale,
+  route: RouteKey,
+  slug?: string,
+): string {
+  return localePath(target, route, slug);
 }
 
 export function isLocale(value: string): value is Locale {
