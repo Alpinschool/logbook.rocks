@@ -97,6 +97,14 @@ html[lang="ar"] .hero h1 {
   font-family: var(--tcs-font-latin-display);
   font-size: clamp(1.9rem, 4vw, 3rem);
   line-height: 1.15;
+  overflow-wrap: break-word;
+}
+
+/* Fits long compounds such as "Ausbildungsprogramme" on one line down to 320px. */
+@media (max-width: 30rem) {
+  html[lang="de"] .page-hero h1 {
+    font-size: min(1.9rem, 6.7vw);
+  }
 }
 
 html[lang="fa"] .page-hero h1,
