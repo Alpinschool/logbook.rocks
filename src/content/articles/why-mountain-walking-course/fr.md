@@ -1,7 +1,7 @@
 ---
 title: "Pourquoi suivre un stage d’initiation à la randonnée en montagne ?"
 description: "« L’alpinisme commence par la randonnée en montagne. » Cette phrase figure dans les premières pages du plan de cours du stage d’initiation à la randonnée en montagne."
-author: "Kaveh Rezaei"
+author: "Kaveh Rezaei Shiraz"
 authorUrl: "https://www.kavehrs.com"
 ---
 
